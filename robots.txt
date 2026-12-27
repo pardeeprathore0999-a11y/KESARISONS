@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Sitemap: https://kesarisons.com/sitemap.xml
+Sitemap: https://kesarisons.shop/sitemap.xml
