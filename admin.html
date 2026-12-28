@@ -566,12 +566,18 @@
             </div>
           </div>
           <div class="admin-3d-card p-5 sm:p-7 space-y-3 max-w-xl text-xs">
-            <h4 class="royal-display text-sm uppercase tracking-widest font-bold text-[#18181B]">Order &amp; Form Email Notifications</h4>
-            <p class="text-slate-600">Emails go to <b>pardeeprathore0999@outlook.com</b> via FormSubmit (free). First time: press <b>Send Test Email</b>, then open the activation mail (check Junk/Spam) and click Activate. Optional backup: free key from web3forms.com.</p>
-            <input id="cms-web3-key" placeholder="Web3Forms Access Key (optional)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
+            <h4 class="royal-display text-sm uppercase tracking-widest font-bold text-[#18181B]">Order &amp; Form Email Notifications (100% Free)</h4>
+            <p class="text-slate-600"><b>1) Owner Alert (Zero Key Needed):</b> Emails go to <b>pardeeprathore0999@outlook.com</b> via FormSubmit. Press <b>Send Test Email</b>, open your inbox/Junk, and click <b>Activate</b> once. Backup: free <code>web3forms.com</code> key.</p>
+            <input id="cms-web3-key" placeholder="Web3Forms Access Key (optional owner alert backup)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
+            <p class="text-slate-600 pt-1"><b>2) Customer Auto HTML Receipt (EmailJS Free 200/mo):</b> Sign up free at <code>emailjs.com</code>, connect Gmail/Outlook, create a template with <code>{{{receipt_html}}}</code>, and paste the 3 public IDs below:</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <input id="cms-ejs-service" placeholder="EmailJS Service ID" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
+              <input id="cms-ejs-template" placeholder="EmailJS Template ID" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
+              <input id="cms-ejs-public" placeholder="EmailJS Public Key" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
+            </div>
             <div class="flex flex-wrap gap-2">
-              <button type="button" onclick="window.saveWeb3Key()" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase"><span>Save Key</span></button>
-              <button type="button" onclick="window.sendTestEmail()" class="btn-silver-primary px-4 py-2 text-[10px] font-bold uppercase"><span>Send Test Email</span></button>
+              <button type="button" onclick="window.saveWeb3Key()" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase"><span>Save Notification Keys</span></button>
+              <button type="button" onclick="window.sendTestEmail()" class="btn-silver-primary px-4 py-2 text-[10px] font-bold uppercase"><span>Send Test Owner Email</span></button>
             </div>
           </div>
 
@@ -1492,8 +1498,13 @@
 
     // ---------- EMAIL SETUP ----------
     window.saveWeb3Key = function() {
-      SITE_CONTENT.web3formsKey = (document.getElementById('cms-web3-key')?.value || '').trim();
-      persistCMSData(); showToast('Key saved. Press Publish Live.');
+      const val = (id) => (document.getElementById(id)?.value || '').trim();
+      SITE_CONTENT.web3formsKey = val('cms-web3-key');
+      SITE_CONTENT.emailjsServiceId = val('cms-ejs-service');
+      SITE_CONTENT.emailjsTemplateId = val('cms-ejs-template');
+      SITE_CONTENT.emailjsPublicKey = val('cms-ejs-public');
+      persistCMSData();
+      showToast('Notification keys saved! Press Publish Live.');
     };
 
     window.sendTestEmail = async function() {
@@ -1513,7 +1524,11 @@
     document.addEventListener('DOMContentLoaded', () => {
       const cfg = getPublishCfg();
       ['owner', 'repo', 'branch'].forEach(k => { const el = document.getElementById('pub-' + k); if (el) el.value = cfg[k] || ''; });
-      const w = document.getElementById('cms-web3-key'); if (w) w.value = SITE_CONTENT.web3formsKey || '';
+      const setV = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+      setV('cms-web3-key', SITE_CONTENT.web3formsKey);
+      setV('cms-ejs-service', SITE_CONTENT.emailjsServiceId);
+      setV('cms-ejs-template', SITE_CONTENT.emailjsTemplateId);
+      setV('cms-ejs-public', SITE_CONTENT.emailjsPublicKey);
       syncRemoteIntoAdmin();
     });
 
