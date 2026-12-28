@@ -40,6 +40,11 @@
       background-color: #09090B;
       color: #FFFFFF;
     }
+    .admin-3d-card, .admin-3d-card input, .admin-3d-card select, .admin-3d-card textarea {
+      color-scheme: light only !important;
+      forced-color-adjust: none !important;
+      color: #0F172A;
+    }
     @media (max-width: 768px) {
       input, select, textarea { font-size: 16px !important; }
     }
@@ -290,19 +295,19 @@
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div class="space-y-1.5">
                     <label class="block text-[9px] uppercase font-bold text-slate-500">Main Photo 1 *</label>
-                    <input type="text" id="adm-p-img1" required placeholder="images/product-slug.webp" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-[11px]" />
+                    <input type="text" id="adm-p-img1" required placeholder="product-slug.webp" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-[11px]" />
                     <input type="text" id="adm-p-alt1" placeholder="Image 1 Alt Tag (SEO)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-[11px]" />
                     <input type="file" accept="image/*" onchange="window.handleAdminImageFile(event, 'adm-p-img1')" class="text-[10px] w-full" />
                   </div>
                   <div class="space-y-1.5">
                     <label class="block text-[9px] uppercase font-bold text-slate-500">Photo 2 (Closeup)</label>
-                    <input type="text" id="adm-p-img2" placeholder="images/product-slug-bead-closeup.webp" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-[11px]" />
+                    <input type="text" id="adm-p-img2" placeholder="product-slug-bead-closeup.webp" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-[11px]" />
                     <input type="text" id="adm-p-alt2" placeholder="Image 2 Alt Tag (SEO)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-[11px]" />
                     <input type="file" accept="image/*" onchange="window.handleAdminImageFile(event, 'adm-p-img2')" class="text-[10px] w-full" />
                   </div>
                   <div class="space-y-1.5">
                     <label class="block text-[9px] uppercase font-bold text-slate-500">Photo 3 (Detail)</label>
-                    <input type="text" id="adm-p-img3" placeholder="images/product-slug-studio-detail.webp" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-[11px]" />
+                    <input type="text" id="adm-p-img3" placeholder="product-slug-studio-detail.webp" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-[11px]" />
                     <input type="text" id="adm-p-alt3" placeholder="Image 3 Alt Tag (SEO)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-[11px]" />
                     <input type="file" accept="image/*" onchange="window.handleAdminImageFile(event, 'adm-p-img3')" class="text-[10px] w-full" />
                   </div>
@@ -366,7 +371,7 @@
                 </div>
                 <div class="bg-white border border-slate-200 rounded-xl p-3 space-y-0.5">
                   <p class="text-[9px] uppercase tracking-wider text-slate-400 font-bold">Google Search Snippet Preview</p>
-                  <p id="adm-serp-url" class="text-[11px] text-emerald-700 truncate">kesarisons.com/product/product-slug</p>
+                  <p id="adm-serp-url" class="text-[11px] text-emerald-700 truncate">kesarisons.shop/#product/product-slug</p>
                   <p id="adm-serp-title" class="text-sm font-semibold text-blue-700 truncate">Product Title | Kesari Sons Jaipur</p>
                   <p id="adm-serp-desc" class="text-[11px] text-slate-600 line-clamp-2">Meta description preview will appear here...</p>
                 </div>
@@ -600,21 +605,21 @@
     const FREE_INDIA_PIN_API = 'https://api.postalpincode.in/pincode/';
 
     const STORE_IMAGE_ALIASES = {
-      "3 pulseras de cuerda ajustables en tono plateado metálico con estrella, luna, abalorio de sol, adecuado para el uso diario de las mujeres y como regalo de pareja_amistad_.webp": "images/madagascar-rose-quartz-love-bracelet.webp",
-      "Pulseiras de Miçangas.webp": "images/lilac-chalcedony-tranquility-bracelet.webp",
-      "WhatsApp Image 2026-12-14 at 8.50.51 PM.webp": "images/aravalli-trio-crystal-bracelet-stack-925-silver.webp",
-      "WhatsApp Image 2026-12-14 at 8.50.51 PM (1).webp": "images/freshwater-baroque-pearl-clear-quartz-bracelet.webp",
-      "WhatsApp Image 2026-12-14 at 8.50.51 PM (2).webp": "images/natural-golden-citrine-abundance-bracelet.webp",
-      "7A Grade Natural Uruguayan Amethyst Beaded Bracelet _ Premium Calming Crystal Jewelry.webp": "images/white-howlite-blue-goldstone-couple-bracelet-set.webp",
-      "Natural Tiger Eye Bracelet.webp": "images/peach-moonstone-grey-agate-luxe-bracelet-stack.webp",
-      "Tiger Eye Beaded Bracelets for Men.webp": "images/lavender-amethyst-serenity-crystal-bracelet.webp",
-      "/madagascar-rose-quartz-love-bracelet.webp": "images/madagascar-rose-quartz-love-bracelet.webp",
-      "madagascar-rose-quartz-love-bracelet.webp": "images/madagascar-rose-quartz-love-bracelet.webp",
-      "/lilac-chalcedony-tranquility-bracelet.webp": "images/lilac-chalcedony-tranquility-bracelet.webp",
-      "lilac-chalcedony-tranquility-bracelet.webp": "images/lilac-chalcedony-tranquility-bracelet.webp"
+      "3 pulseras de cuerda ajustables en tono plateado metálico con estrella, luna, abalorio de sol, adecuado para el uso diario de las mujeres y como regalo de pareja_amistad_.webp": "madagascar-rose-quartz-love-bracelet.webp",
+      "Pulseiras de Miçangas.webp": "lilac-chalcedony-tranquility-bracelet.webp",
+      "WhatsApp Image 2026-12-14 at 8.50.51 PM.webp": "aravalli-trio-crystal-bracelet-stack-925-silver.webp",
+      "WhatsApp Image 2026-12-14 at 8.50.51 PM (1).webp": "freshwater-baroque-pearl-clear-quartz-bracelet.webp",
+      "WhatsApp Image 2026-12-14 at 8.50.51 PM (2).webp": "natural-golden-citrine-abundance-bracelet.webp",
+      "7A Grade Natural Uruguayan Amethyst Beaded Bracelet _ Premium Calming Crystal Jewelry.webp": "white-howlite-blue-goldstone-couple-bracelet-set.webp",
+      "Natural Tiger Eye Bracelet.webp": "peach-moonstone-grey-agate-luxe-bracelet-stack.webp",
+      "Tiger Eye Beaded Bracelets for Men.webp": "lavender-amethyst-serenity-crystal-bracelet.webp",
+      "/madagascar-rose-quartz-love-bracelet.webp": "madagascar-rose-quartz-love-bracelet.webp",
+      "madagascar-rose-quartz-love-bracelet.webp": "madagascar-rose-quartz-love-bracelet.webp",
+      "/lilac-chalcedony-tranquility-bracelet.webp": "lilac-chalcedony-tranquility-bracelet.webp",
+      "lilac-chalcedony-tranquility-bracelet.webp": "lilac-chalcedony-tranquility-bracelet.webp"
 };
     function esc(v) { return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-    function resolveStoreImage(v) { if (!v) return ''; const r = String(v).trim(); if (/^(data|blob|https?):/i.test(r) || r.startsWith('//')) return r; return (STORE_IMAGE_ALIASES[r] || r).replace(/^\/+/, ''); }
+    function resolveStoreImage(v) { if (!v) return ''; const r = String(v).trim(); if (/^(data|blob|https?):/i.test(r) || r.startsWith('//')) return r; return (STORE_IMAGE_ALIASES[r] || r).replace(/^\/+/, '').replace(/^images\//i, ''); }
 
     const DEFAULT_PRODUCTS = [
       {
@@ -628,11 +633,11 @@
             "material": "Natural Green Moss Agate, Rose Quartz & Prehnite • Fluted 92.5 Silver Beads",
             "dimensions": "8mm Natural Round Beads • Stretch Fit (6.5–7.5 in)",
             "karigarHours": "Hand-Sorted & Strung in Johari Bazaar, Jaipur",
-            "img": "images/aravalli-trio-crystal-bracelet-stack-925-silver.webp",
+            "img": "aravalli-trio-crystal-bracelet-stack-925-silver.webp",
             "imgAlt": "Aravalli Trio 3-piece natural Moss Agate, Rose Quartz and Prehnite crystal bracelet stack with 92.5 sterling silver spacers on travertine stone",
-            "img2": "images/aravalli-trio-crystal-bracelet-stack-925-silver-bead-closeup.webp",
+            "img2": "aravalli-trio-crystal-bracelet-stack-925-silver-bead-closeup.webp",
             "img2Alt": "Macro closeup of fluted 92.5 sterling silver focal beads and natural Moss Agate, Rose Quartz and Prehnite gemstones",
-            "img3": "images/aravalli-trio-crystal-bracelet-stack-925-silver-studio-detail.webp",
+            "img3": "aravalli-trio-crystal-bracelet-stack-925-silver-studio-detail.webp",
             "img3Alt": "Side studio detail of handcrafted 8mm Aravalli Trio gemstone stretch bracelet set from Johari Bazaar Jaipur",
             "desc": "Our signature three-piece crystal ensemble uniting grounding Green Moss Agate, heart-opening Rose Quartz, and serene Prehnite, each accented with a fluted 92.5 sterling silver focal bead and clear quartz amplifiers.",
             "craftDetails": "Ethically sourced natural gemstones hand-selected for mineral clarity and strung on high-tension double-core elastic cord with hallmarked 92.5 sterling silver accents.",
@@ -655,11 +660,11 @@
             "material": "Lustrous Freshwater Baroque Pearls & Faceted Clear Quartz",
             "dimensions": "9–10mm Organic Pearls • Elasticated Comfort Fit",
             "karigarHours": "Hand-Knotted & Matched for Nacre Luster",
-            "img": "images/freshwater-baroque-pearl-clear-quartz-bracelet.webp",
+            "img": "freshwater-baroque-pearl-clear-quartz-bracelet.webp",
             "imgAlt": "Handcrafted organic white freshwater baroque pearl and faceted clear rock quartz bracelet on Carrara marble",
-            "img2": "images/freshwater-baroque-pearl-clear-quartz-bracelet-bead-closeup.webp",
+            "img2": "freshwater-baroque-pearl-clear-quartz-bracelet-bead-closeup.webp",
             "img2Alt": "Macro view of iridescent nacre luster on freshwater baroque pearls alternating with faceted clear quartz crystal beads",
-            "img3": "images/freshwater-baroque-pearl-clear-quartz-bracelet-studio-detail.webp",
+            "img3": "freshwater-baroque-pearl-clear-quartz-bracelet-studio-detail.webp",
             "img3Alt": "Sterling clasp and organic baroque pearl crystal bracelet studio view from Kesari Sons Jaipur",
             "desc": "Luminous organic freshwater baroque pearls (Moti) alternating with faceted crystal-clear rock quartz beads for effortless day-to-evening elegance.",
             "craftDetails": "Each irregular baroque pearl is individually graded for thick iridescent nacre and paired with diamond-cut natural rock crystal.",
@@ -682,11 +687,11 @@
             "material": "Natural Honey-Gold Citrine Quartz • High-Clarity Polished Beads",
             "dimensions": "10mm Statement Beads • Stretch Fit (6.5–7.5 in)",
             "karigarHours": "Ethically Sourced & Hand-Polished in Jaipur",
-            "img": "images/natural-golden-citrine-abundance-bracelet.webp",
+            "img": "natural-golden-citrine-abundance-bracelet.webp",
             "imgAlt": "10mm high-clarity natural honey-gold Citrine quartz crystal bead bracelet glowing in warm sunlight on ivory stone",
-            "img2": "images/natural-golden-citrine-abundance-bracelet-bead-closeup.webp",
+            "img2": "natural-golden-citrine-abundance-bracelet-bead-closeup.webp",
             "img2Alt": "Macro closeup showing translucent golden internal crystal clarity of natural Citrine Sunela beads",
-            "img3": "images/natural-golden-citrine-abundance-bracelet-studio-detail.webp",
+            "img3": "natural-golden-citrine-abundance-bracelet-studio-detail.webp",
             "img3Alt": "Hand-polished 10mm stretch Citrine abundance bracelet studio detail from Kesari Sons Jaipur",
             "desc": "Sunlit honey-gold Citrine (Sunela) beads prized for warmth, confidence, and financial abundance, hand-polished in Jaipur to a glassy internal glow.",
             "craftDetails": "Sorted from high-clarity natural quartz crystals for warm amber-gold saturation without artificial dyes.",
@@ -709,11 +714,11 @@
             "material": "Natural Marbled White Howlite & Midnight Blue Goldstone",
             "dimensions": "8mm Smooth Beads • Unisex Wrist Fit (7.0–8.0 in)",
             "karigarHours": "Matched Pair Hand-Strung on Heavy-Duty Cord",
-            "img": "images/white-howlite-blue-goldstone-couple-bracelet-set.webp",
+            "img": "white-howlite-blue-goldstone-couple-bracelet-set.webp",
             "imgAlt": "Yin-Yang matching pair of 8mm marbled white Howlite and starry midnight blue Goldstone unisex bracelets on slate stone",
-            "img2": "images/white-howlite-blue-goldstone-couple-bracelet-set-bead-closeup.webp",
+            "img2": "white-howlite-blue-goldstone-couple-bracelet-set-bead-closeup.webp",
             "img2Alt": "Macro bead comparison of grey-veined natural white Howlite and sparkling midnight blue Goldstone",
-            "img3": "images/white-howlite-blue-goldstone-couple-bracelet-set-studio-detail.webp",
+            "img3": "white-howlite-blue-goldstone-couple-bracelet-set-studio-detail.webp",
             "img3Alt": "Close studio view of 8mm couple crystal stretch bracelet set handcrafted in Jaipur",
             "desc": "A bold monochrome contrast pairing calming marble-veined White Howlite with starry Midnight Blue Goldstone—crafted for men, women, or couple gifting.",
             "craftDetails": "Includes two full-size 8mm beaded stretch bracelets tension-knotted on reinforced elastic for daily unisex wear.",
@@ -736,11 +741,11 @@
             "material": "Natural Peach Moonstone, Botswanan Grey Agate & 18K Gold-Plated Drop Charm",
             "dimensions": "8mm & 10mm Graduated Beads • Set of 3 Strands",
             "karigarHours": "Hand-Assembled with Tarnish-Resistant Gold Accents",
-            "img": "images/peach-moonstone-grey-agate-luxe-bracelet-stack.webp",
+            "img": "peach-moonstone-grey-agate-luxe-bracelet-stack.webp",
             "imgAlt": "Three-strand Peach Moonstone and banded grey Botswana Agate bracelet stack with 18K gold spacers and teardrop charm on alabaster",
-            "img2": "images/peach-moonstone-grey-agate-luxe-bracelet-stack-bead-closeup.webp",
+            "img2": "peach-moonstone-grey-agate-luxe-bracelet-stack-bead-closeup.webp",
             "img2Alt": "Macro view of adularescent Peach Moonstone, natural banded grey Agate, ribbed gold spacers and teardrop charm",
-            "img3": "images/peach-moonstone-grey-agate-luxe-bracelet-stack-studio-detail.webp",
+            "img3": "peach-moonstone-grey-agate-luxe-bracelet-stack-studio-detail.webp",
             "img3Alt": "Graduated 8mm and 10mm luxury neutral crystal bracelet stack photographed in natural light",
             "desc": "Soft neutral tones of banded Botswana grey agate and glowing peach moonstone (Chandramani) finished with ribbed gold-tone spacer beads and a delicate teardrop charm.",
             "craftDetails": "Graduated 8mm and 10mm natural mineral beads paired with anti-tarnish 18K gold-micron-plated accents.",
@@ -763,11 +768,11 @@
             "material": "Translucent Pastel Lavender Amethyst Quartz",
             "dimensions": "10mm Smooth Round Beads • Stretch Fit (6.5–7.5 in)",
             "karigarHours": "Color-Matched Pastel Beads from Jaipur Lapidary",
-            "img": "images/lavender-amethyst-serenity-crystal-bracelet.webp",
+            "img": "lavender-amethyst-serenity-crystal-bracelet.webp",
             "imgAlt": "10mm translucent pastel Lavender Amethyst quartz bead bracelet on pale cool limestone",
-            "img2": "images/lavender-amethyst-serenity-crystal-bracelet-bead-closeup.webp",
+            "img2": "lavender-amethyst-serenity-crystal-bracelet-bead-closeup.webp",
             "img2Alt": "Close-up of frosted lilac translucent Lavender Amethyst natural crystal beads with subtle quartz banding",
-            "img3": "images/lavender-amethyst-serenity-crystal-bracelet-studio-detail.webp",
+            "img3": "lavender-amethyst-serenity-crystal-bracelet-studio-detail.webp",
             "img3Alt": "Hand-strung 10mm Lavender Amethyst serenity bracelet studio view from Kesari Sons Jaipur",
             "desc": "Dreamy pastel lilac Amethyst (Jamunia) beads with a soft frosted translucency designed to bring calm, restful sleep, mental clarity, and refined pastel style.",
             "craftDetails": "Unheated, natural pastel amethyst quartz matched strand-by-strand for uniform soft violet luminosity.",
@@ -790,11 +795,11 @@
             "material": "Natural Translucent Madagascar Rose Quartz",
             "dimensions": "10mm Round Beads • Comfort Stretch Fit (6.5–7.5 in)",
             "karigarHours": "Hand-Selected for Even Blush Translucent Tone",
-            "img": "images/madagascar-rose-quartz-love-bracelet.webp",
+            "img": "madagascar-rose-quartz-love-bracelet.webp",
             "imgAlt": "10mm translucent blush-pink Madagascar Rose Quartz round crystal bracelet on pearl silk and marble",
-            "img2": "images/madagascar-rose-quartz-love-bracelet-bead-closeup.webp",
+            "img2": "madagascar-rose-quartz-love-bracelet-bead-closeup.webp",
             "img2Alt": "Macro closeup of silky blush-pink Madagascar Rose Quartz natural gemstone beads",
-            "img3": "images/madagascar-rose-quartz-love-bracelet-studio-detail.webp",
+            "img3": "madagascar-rose-quartz-love-bracelet-studio-detail.webp",
             "img3Alt": "Side detail of genuine translucent Madagascar Rose Quartz love bracelet in soft daylight",
             "desc": "Classic blush-pink Madagascar Rose Quartz—revered as the stone of unconditional love, heart chakra balance, and gentle emotional harmony.",
             "craftDetails": "Precision-calibrated 10mm genuine Madagascar rose quartz spheres polished for a soft glassy sheen.",
@@ -817,11 +822,11 @@
             "material": "Natural Translucent Lavender Chalcedony",
             "dimensions": "10mm Smooth Beads • Stretch Fit (6.5–7.5 in)",
             "karigarHours": "Precision-Drilled & Silk-Finished in Jaipur",
-            "img": "images/lilac-chalcedony-tranquility-bracelet.webp",
+            "img": "lilac-chalcedony-tranquility-bracelet.webp",
             "imgAlt": "10mm silky translucent lavender-blue Lilac Chalcedony gemstone bracelet on frosted travertine",
-            "img2": "images/lilac-chalcedony-tranquility-bracelet-bead-closeup.webp",
+            "img2": "lilac-chalcedony-tranquility-bracelet-bead-closeup.webp",
             "img2Alt": "Close-up of velvety lavender-blue Lilac Chalcedony round crystal beads showing soft natural banding",
-            "img3": "images/lilac-chalcedony-tranquility-bracelet-studio-detail.webp",
+            "img3": "lilac-chalcedony-tranquility-bracelet-studio-detail.webp",
             "img3Alt": "Minimalist single-strand 10mm Lilac Chalcedony tranquility bracelet studio view",
             "desc": "Velvety lavender-blue Chalcedony beads prized for soothing communication, throat chakra calm, and serene minimalist styling.",
             "craftDetails": "Cut from fine microcrystalline natural chalcedony exhibiting an unmistakable silky pastel glow.",
@@ -844,11 +849,11 @@
             "material": "Natural Pink Kunzite / Morganite & Iridescent Peafowl Agate",
             "dimensions": "8mm Beads • Includes Both Complementary Bracelets",
             "karigarHours": "Hand-Paired Contrast Set from Johari Bazaar",
-            "img": "images/pink-kunzite-peafowl-agate-contrast-bracelet-duo.webp",
+            "img": "pink-kunzite-peafowl-agate-contrast-bracelet-duo.webp",
             "imgAlt": "Dual contrast pair of 8mm sakura-pink Kunzite and iridescent emerald-black Peafowl Peacock Agate crystal bracelets on ivory stone",
-            "img2": "images/pink-kunzite-peafowl-agate-contrast-bracelet-duo-bead-closeup.webp",
+            "img2": "pink-kunzite-peafowl-agate-contrast-bracelet-duo-bead-closeup.webp",
             "img2Alt": "Macro closeup of translucent pink Kunzite beads beside banded green-black Peacock Agate beads",
-            "img3": "images/pink-kunzite-peafowl-agate-contrast-bracelet-duo-studio-detail.webp",
+            "img3": "pink-kunzite-peafowl-agate-contrast-bracelet-duo-studio-detail.webp",
             "img3Alt": "Hand-paired 8mm Kunzite and Peafowl Agate dual-wrist gemstone bracelets from Johari Bazaar Jaipur",
             "desc": "An expressive dual-bracelet pairing uniting soft sakura-pink Kunzite with deep iridescent emerald-black Peafowl (Peacock) Agate.",
             "craftDetails": "Balanced 8mm duo engineered to be worn stacked together or shared as complementary partner bracelets.",
@@ -867,7 +872,7 @@
     const DEFAULT_SLIDES = [
       {
             "type": "image",
-            "src": "images/kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp",
+            "src": "kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp",
             "alt": "Curated natural gemstone and freshwater baroque pearl bracelets by Kesari Sons Jaipur on Carrara marble",
             "h2": "JOHARI BAZAAR, JAIPUR",
             "h1": "Natural Crystal & Pearl Couture",
@@ -875,7 +880,7 @@
       },
       {
             "type": "image",
-            "src": "images/natural-golden-citrine-abundance-bracelet.webp",
+            "src": "natural-golden-citrine-abundance-bracelet.webp",
             "alt": "10mm Natural Golden Citrine Sunela crystal bracelet glowing in Jaipur daylight",
             "h2": "RADIANT ENERGY",
             "h1": "Golden Citrine & Healing Gemstones",
@@ -883,7 +888,7 @@
       },
       {
             "type": "image",
-            "src": "images/freshwater-baroque-pearl-clear-quartz-bracelet.webp",
+            "src": "freshwater-baroque-pearl-clear-quartz-bracelet.webp",
             "alt": "Organic freshwater baroque pearl and faceted clear rock quartz bracelet",
             "h2": "ORGANIC LUXURY",
             "h1": "Freshwater Baroque Pearls & Quartz",
@@ -891,7 +896,7 @@
       },
       {
             "type": "image",
-            "src": "images/aravalli-trio-crystal-bracelet-stack-925-silver.webp",
+            "src": "aravalli-trio-crystal-bracelet-stack-925-silver.webp",
             "alt": "Aravalli Trio 3-piece crystal bracelet stack with fluted 92.5 sterling silver spacers",
             "h2": "92.5 STERLING SILVER ACCENTS",
             "h1": "Curated Multi-Crystal Stacks",
@@ -1098,7 +1103,7 @@
       const d = g('adm-p-seo-desc') || g('adm-p-desc') || 'Handcrafted natural crystal & gemstone bracelet from Johari Bazaar, Jaipur.';
       const tl = document.getElementById('adm-seo-title-len'); if (tl) tl.textContent = t.length + '/60';
       const dl = document.getElementById('adm-seo-desc-len'); if (dl) dl.textContent = d.length + '/160';
-      const su = document.getElementById('adm-serp-url'); if (su) su.textContent = 'kesarisons.com/product/' + slug;
+      const su = document.getElementById('adm-serp-url'); if (su) su.textContent = 'kesarisons.shop/#product/' + slug;
       const st = document.getElementById('adm-serp-title'); if (st) st.textContent = t;
       const sd = document.getElementById('adm-serp-desc'); if (sd) sd.textContent = d;
     };
@@ -1281,8 +1286,8 @@
     window.addAdminHeroSlide = function() {
       HERO_SLIDES.push({
         type: 'image',
-        src: 'images/kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp',
-        poster: 'images/kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp',
+        src: 'kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp',
+        poster: 'kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp',
         alt: 'Natural crystal and freshwater pearl bracelets crafted in Johari Bazaar Jaipur',
         h1: 'Jaipur Natural Crystal Couture',
         h2: 'Handcrafted Exclusively in Johari Bazaar',
@@ -1443,7 +1448,7 @@
         if (cache[val]) return cache[val];
         const ext = val.startsWith('data:image/webp') ? 'webp' : 'jpg';
         const slug = slugifySeo(seoHint || 'crystal-bracelet');
-        const path = 'images/' + slug + '.' + ext;
+        const path = slug + '.' + ext;
         await ghPut(cfg, path, val.split(',')[1], 'Upload SEO image ' + path);
         return (cache[val] = path);
       };
@@ -1663,7 +1668,7 @@
             <img src="${it.dataUrl}" alt="${it.imgAlt}" class="w-20 h-24 object-cover rounded-xl border border-slate-200 shrink-0" />
             <div class="min-w-0 w-full">
               <p class="text-[9px] text-slate-500 truncate" title="${it.origName}">Old: ${it.origName}</p>
-              <p class="text-[9px] font-bold text-emerald-700 truncate">New: images/${it.slug}.webp</p>
+              <p class="text-[9px] font-bold text-emerald-700 truncate">New: ${it.slug}.webp</p>
             </div>
           </div>
           <div class="md:col-span-10 grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -1758,7 +1763,7 @@
       for (const it of BULK_QUEUE) {
         let base = it.slug || 'crystal-bracelet';
         seenNames[base] = (seenNames[base] || 0) + 1;
-        const fname = 'images/' + (seenNames[base] > 1 ? `${base}-${seenNames[base]}` : base) + '.webp';
+        const fname = (seenNames[base] > 1 ? `${base}-${seenNames[base]}` : base) + '.webp';
         const binStr = atob(it.dataUrl.split(',')[1]);
         const data = new Uint8Array(binStr.length);
         for (let i = 0; i < binStr.length; i++) data[i] = binStr.charCodeAt(i);

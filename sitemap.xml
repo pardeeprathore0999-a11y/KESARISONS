@@ -1,43 +1,139 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kesarisons.shop/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kesarisons.shop/kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp</image:loc>
+      <image:title>Kesari Sons Jaipur Natural Crystal and Pearl Bracelets</image:title>
+      <image:caption>Handcrafted natural healing crystal, gemstone and freshwater baroque pearl bracelets from Johari Bazaar, Jaipur</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/jaipur-johari-bazaar-gemstone-atelier-workshop.webp</image:loc>
+      <image:title>Kesari Sons Johari Bazaar Jaipur Lapidary Workshop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/aravalli-trio-crystal-bracelet-stack-925-silver.webp</image:loc>
+      <image:title>Aravalli Trio Crystal Bracelet Stack with 92.5 Silver Spacers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/aravalli-trio-crystal-bracelet-stack-925-silver-bead-closeup.webp</image:loc>
+      <image:title>Aravalli Trio Crystal Stack 92.5 Sterling Silver Bead Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/aravalli-trio-crystal-bracelet-stack-925-silver-studio-detail.webp</image:loc>
+      <image:title>Aravalli Trio Moss Agate Rose Quartz Prehnite Studio Detail</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/freshwater-baroque-pearl-clear-quartz-bracelet.webp</image:loc>
+      <image:title>Baroque Pearl and Clear Quartz Bracelet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/freshwater-baroque-pearl-clear-quartz-bracelet-bead-closeup.webp</image:loc>
+      <image:title>Freshwater Baroque Pearl Nacre Luster Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/freshwater-baroque-pearl-clear-quartz-bracelet-studio-detail.webp</image:loc>
+      <image:title>Baroque Pearl and Faceted Rock Quartz Studio View</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/natural-golden-citrine-abundance-bracelet.webp</image:loc>
+      <image:title>Golden Citrine Sunela 10mm Abundance Bracelet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/natural-golden-citrine-abundance-bracelet-bead-closeup.webp</image:loc>
+      <image:title>Natural Golden Citrine Crystal Clarity Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/natural-golden-citrine-abundance-bracelet-studio-detail.webp</image:loc>
+      <image:title>Natural Citrine Quartz Bracelet Jaipur Studio View</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/white-howlite-blue-goldstone-couple-bracelet-set.webp</image:loc>
+      <image:title>Yin-Yang White Howlite and Blue Goldstone Couple Bracelet Set</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/white-howlite-blue-goldstone-couple-bracelet-set-bead-closeup.webp</image:loc>
+      <image:title>Marbled White Howlite and Starry Blue Goldstone Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/white-howlite-blue-goldstone-couple-bracelet-set-studio-detail.webp</image:loc>
+      <image:title>Unisex 8mm Couple Crystal Bracelet Set Studio Detail</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/peach-moonstone-grey-agate-luxe-bracelet-stack.webp</image:loc>
+      <image:title>Peach Moonstone and Grey Agate Luxe 3-Strand Bracelet Stack</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/peach-moonstone-grey-agate-luxe-bracelet-stack-bead-closeup.webp</image:loc>
+      <image:title>Chandramani Peach Moonstone and Botswana Grey Agate Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/peach-moonstone-grey-agate-luxe-bracelet-stack-studio-detail.webp</image:loc>
+      <image:title>3-Strand Peach Moonstone Bracelet Stack Studio View</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/lavender-amethyst-serenity-crystal-bracelet.webp</image:loc>
+      <image:title>Lavender Amethyst Jamunia 10mm Serenity Bracelet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/lavender-amethyst-serenity-crystal-bracelet-bead-closeup.webp</image:loc>
+      <image:title>Pastel Lavender Amethyst Quartz Beads Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/lavender-amethyst-serenity-crystal-bracelet-studio-detail.webp</image:loc>
+      <image:title>Lavender Amethyst Crystal Bracelet Studio Detail</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/madagascar-rose-quartz-love-bracelet.webp</image:loc>
+      <image:title>Madagascar Rose Quartz 10mm Love Bracelet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/madagascar-rose-quartz-love-bracelet-bead-closeup.webp</image:loc>
+      <image:title>Blush Pink Madagascar Rose Quartz Bead Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/madagascar-rose-quartz-love-bracelet-studio-detail.webp</image:loc>
+      <image:title>Madagascar Rose Quartz Bracelet Studio View</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/lilac-chalcedony-tranquility-bracelet.webp</image:loc>
+      <image:title>Lilac Chalcedony 10mm Tranquility Bracelet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/lilac-chalcedony-tranquility-bracelet-bead-closeup.webp</image:loc>
+      <image:title>Silky Lavender-Blue Lilac Chalcedony Bead Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/lilac-chalcedony-tranquility-bracelet-studio-detail.webp</image:loc>
+      <image:title>Lilac Chalcedony Single Strand Bracelet Studio View</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/pink-kunzite-peafowl-agate-contrast-bracelet-duo.webp</image:loc>
+      <image:title>Pink Kunzite and Peafowl Agate Contrast Bracelet Duo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/pink-kunzite-peafowl-agate-contrast-bracelet-duo-bead-closeup.webp</image:loc>
+      <image:title>Sakura Pink Kunzite and Peafowl Peacock Agate Closeup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kesarisons.shop/pink-kunzite-peafowl-agate-contrast-bracelet-duo-studio-detail.webp</image:loc>
+      <image:title>Kunzite and Peacock Agate Bracelet Duo Studio View</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://kesarisons.shop/product/aravalli-trio-crystal-bracelet-stack-925-silver</loc>
+    <loc>https://kesarisons.shop/llms.txt</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kesarisons.shop/product/freshwater-baroque-pearl-clear-quartz-bracelet</loc>
+    <loc>https://kesarisons.shop/llms-full.txt</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://kesarisons.shop/product/natural-golden-citrine-abundance-bracelet</loc>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://kesarisons.shop/product/white-howlite-blue-goldstone-couple-bracelet-set</loc>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://kesarisons.shop/product/peach-moonstone-grey-agate-luxe-bracelet-stack</loc>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://kesarisons.shop/product/lavender-amethyst-serenity-crystal-bracelet</loc>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://kesarisons.shop/product/madagascar-rose-quartz-love-bracelet</loc>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://kesarisons.shop/product/lilac-chalcedony-tranquility-bracelet</loc>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://kesarisons.shop/product/pink-kunzite-peafowl-agate-contrast-bracelet-duo</loc>
-    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
