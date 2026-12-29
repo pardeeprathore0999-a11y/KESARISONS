@@ -579,11 +579,7 @@
             </div>
           </div>
           <div class="admin-3d-card p-5 sm:p-7 space-y-3 max-w-xl text-xs">
-            <h4 class="royal-display text-sm uppercase tracking-widest font-bold text-[#18181B]">UPI Payments &amp; Email Notifications (100% Free)</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <input id="cms-upi-id" placeholder="Merchant UPI ID (e.g. name@okicici)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
-              <input id="cms-upi-name" placeholder="UPI Business Name (Kesari Sons Jaipur)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
-            </div>
+            <h4 class="royal-display text-sm uppercase tracking-widest font-bold text-[#18181B]">Order &amp; Form Email Notifications (100% Free)</h4>
             <input id="cms-owner-email" type="email" placeholder="Owner Order Alert Email (pardeeprathore0999@outlook.com)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
             <p class="text-slate-600"><b>1) Owner Order Email Alert:</b> By default alerts go via FormSubmit. Click <b>Send Test Owner Email</b> (or <b>Direct Activate FormSubmit</b>) and click <b>Activate Form</b> inside your Outlook Inbox/Junk once. <b>Fastest zero-spam alternative:</b> paste a free key from <code>web3forms.com</code> below:</p>
             <input id="cms-web3-key" placeholder="Web3Forms Access Key (recommended — instant Outlook Inbox delivery)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
@@ -595,7 +591,7 @@
             </div>
             <div id="cms-email-status-box" class="hidden"></div>
             <div class="flex flex-wrap gap-2">
-              <button type="button" onclick="window.saveWeb3Key()" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase"><span>Save UPI &amp; Email Settings</span></button>
+              <button type="button" onclick="window.saveWeb3Key()" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase"><span>Save Notification Keys</span></button>
               <button type="button" onclick="window.sendTestEmail()" class="btn-silver-primary px-4 py-2 text-[10px] font-bold uppercase"><span>Send Test Owner Email</span></button>
               <button type="button" onclick="window.triggerDirectFormSubmit()" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase"><span>Direct Activate FormSubmit</span></button>
             </div>
@@ -955,8 +951,6 @@
       "seoTitle": "Kesari Sons Jaipur | Natural Crystal, Gemstone & Pearl Bracelets",
       "seoDesc": "Shop 100% natural healing crystal, gemstone, and freshwater baroque pearl bracelets handcrafted in Johari Bazaar, Jaipur with 92.5 sterling silver accents. Retail & Wholesale.",
       "seoKeywords": "Crystal Bracelets Jaipur, Natural Gemstone Bracelets, Citrine Sunela Bracelet, Madagascar Rose Quartz Bracelet, Baroque Pearl Moti Bracelet, Lavender Amethyst Bracelet, Kesari Sons",
-      "upiId": "",
-      "upiName": "Kesari Sons Jaipur",
       "ownerEmail": "pardeeprathore0999@outlook.com"
 };
 
@@ -1676,26 +1670,20 @@
       } catch (err) { showToast(err.message || 'Publish failed'); }
     };
 
-    // ---------- UPI PAYMENTS & EMAIL SETUP ----------
+    // ---------- ORDER & FORM EMAIL SETUP ----------
     window.saveWeb3Key = function() {
       const val = (id) => (document.getElementById(id)?.value || '').trim();
-      const upi = val('cms-upi-id');
-      if (upi && !/^[A-Za-z0-9.\-_]{2,}@[A-Za-z0-9.\-_]{2,}$/.test(upi)) {
-        return showToast('Invalid UPI ID format (use example@okicici or mobile@ybl)');
-      }
       const ownerMail = val('cms-owner-email') || 'pardeeprathore0999@outlook.com';
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ownerMail)) {
         return showToast('Enter a valid Owner Notification Email');
       }
-      SITE_CONTENT.upiId = upi;
-      SITE_CONTENT.upiName = val('cms-upi-name') || 'Kesari Sons Jaipur';
       SITE_CONTENT.ownerEmail = ownerMail;
       SITE_CONTENT.web3formsKey = val('cms-web3-key');
       SITE_CONTENT.emailjsServiceId = val('cms-ejs-service');
       SITE_CONTENT.emailjsTemplateId = val('cms-ejs-template');
       SITE_CONTENT.emailjsPublicKey = val('cms-ejs-public');
       persistCMSData();
-      showToast('UPI & Email Settings Saved! Press Publish Live.');
+      showToast('Email Notification Keys Saved! Press Publish Live.');
     };
 
     function showEmailDiagBox(kind, msg) {
@@ -1774,8 +1762,6 @@
       const cfg = getPublishCfg();
       ['owner', 'repo', 'branch'].forEach(k => { const el = document.getElementById('pub-' + k); if (el) el.value = cfg[k] || ''; });
       const setV = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
-      setV('cms-upi-id', SITE_CONTENT.upiId);
-      setV('cms-upi-name', SITE_CONTENT.upiName || 'Kesari Sons Jaipur');
       setV('cms-owner-email', SITE_CONTENT.ownerEmail || 'pardeeprathore0999@outlook.com');
       setV('cms-web3-key', SITE_CONTENT.web3formsKey);
       setV('cms-ejs-service', SITE_CONTENT.emailjsServiceId);
