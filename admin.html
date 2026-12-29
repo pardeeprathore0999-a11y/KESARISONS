@@ -580,8 +580,8 @@
           </div>
           <div class="admin-3d-card p-5 sm:p-7 space-y-3 max-w-xl text-xs">
             <h4 class="royal-display text-sm uppercase tracking-widest font-bold text-[#18181B]">Order &amp; Form Email Notifications (100% Free)</h4>
-            <input id="cms-owner-email" type="email" placeholder="Owner Order Alert Email (pardeeprathore0999@outlook.com)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
-            <p class="text-slate-600"><b>1) Owner Order Email Alert:</b> By default alerts go via FormSubmit. Click <b>Send Test Owner Email</b> (or <b>Direct Activate FormSubmit</b>) and click <b>Activate Form</b> inside your Outlook Inbox/Junk once. <b>Fastest zero-spam alternative:</b> paste a free key from <code>web3forms.com</code> below:</p>
+            <input id="cms-owner-email" type="text" placeholder="Owner Alert Email or FormSubmit Token (pardeeprathore0999@outlook.com)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
+            <p class="text-slate-600"><b>1) Owner Order Email Alert (Recommended — Web3Forms):</b> Outlook अक्सर FormSubmit को Spam में रोकता है। पक्के Inbox डिलीवरी के लिए 30 सेकंड में <code>web3forms.com</code> से मुफ्त Access Key लें, नीचे पेस्ट करें, और <b>Save Notification Keys → Publish Live</b> दबाएँ।</p>
             <input id="cms-web3-key" placeholder="Web3Forms Access Key (recommended — instant Outlook Inbox delivery)" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2" />
             <p class="text-slate-600 pt-1"><b>2) Customer Auto HTML Receipt (EmailJS Free 200/mo):</b> Sign up free at <code>emailjs.com</code>, connect Gmail/Outlook, create a template with <code>{{{receipt_html}}}</code> + To Email <code>{{to_email}}</code>, and paste the 3 public IDs below:</p>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -593,6 +593,7 @@
             <div class="flex flex-wrap gap-2">
               <button type="button" onclick="window.saveWeb3Key()" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase"><span>Save Notification Keys</span></button>
               <button type="button" onclick="window.sendTestEmail()" class="btn-silver-primary px-4 py-2 text-[10px] font-bold uppercase"><span>Send Test Owner Email</span></button>
+              <a href="https://web3forms.com/#start" target="_blank" rel="noopener noreferrer" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase inline-flex items-center"><span>Get Free Web3Forms Key →</span></a>
               <button type="button" onclick="window.triggerDirectFormSubmit()" class="btn-silver-secondary px-4 py-2 text-[10px] font-bold uppercase"><span>Direct Activate FormSubmit</span></button>
             </div>
           </div>
@@ -1462,6 +1463,11 @@
       setV('cms-seo-title', SITE_CONTENT.seoTitle);
       setV('cms-seo-desc', SITE_CONTENT.seoDesc);
       setV('cms-seo-keywords', SITE_CONTENT.seoKeywords);
+      setV('cms-owner-email', SITE_CONTENT.ownerEmail || 'pardeeprathore0999@outlook.com');
+      setV('cms-web3-key', SITE_CONTENT.web3formsKey);
+      setV('cms-ejs-service', SITE_CONTENT.emailjsServiceId);
+      setV('cms-ejs-template', SITE_CONTENT.emailjsTemplateId);
+      setV('cms-ejs-public', SITE_CONTENT.emailjsPublicKey);
     };
 
     window.saveAdminContent = function(e) {
@@ -1671,11 +1677,20 @@
     };
 
     // ---------- ORDER & FORM EMAIL SETUP ----------
+    function isValidOwnerTarget(val) {
+      const clean = String(val || '').trim().replace(/^https?:\/\/formsubmit\.co\/(?:ajax\/|el\/)?/i, '').replace(/\/+$/, '');
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean) || /^[A-Za-z0-9]{16,80}$/.test(clean);
+    }
+
+    function normalizeFormSubmitTarget(val) {
+      return String(val || '').trim().replace(/^https?:\/\/formsubmit\.co\/(?:ajax\/|el\/)?/i, '').replace(/\/+$/, '');
+    }
+
     window.saveWeb3Key = function() {
       const val = (id) => (document.getElementById(id)?.value || '').trim();
       const ownerMail = val('cms-owner-email') || 'pardeeprathore0999@outlook.com';
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ownerMail)) {
-        return showToast('Enter a valid Owner Notification Email');
+      if (!isValidOwnerTarget(ownerMail)) {
+        return showToast('Enter a valid Owner Notification Email (or FormSubmit token)');
       }
       SITE_CONTENT.ownerEmail = ownerMail;
       SITE_CONTENT.web3formsKey = val('cms-web3-key');
@@ -1690,7 +1705,7 @@
       const box = document.getElementById('cms-email-status-box');
       if (!box) return;
       box.textContent = msg;
-      box.className = 'p-3 rounded-xl border text-[11px] font-medium ' + (
+      box.className = 'p-3 rounded-xl border text-[11px] font-medium whitespace-pre-line ' + (
         kind === 'ok' ? 'bg-emerald-50 border-emerald-300 text-emerald-900' :
         kind === 'warn' ? 'bg-amber-50 border-amber-300 text-amber-950' :
         'bg-rose-50 border-rose-300 text-rose-900'
@@ -1698,43 +1713,102 @@
       box.classList.remove('hidden');
     }
 
+    async function adminPostWithFallback(url, payload, timeoutMs = 15000) {
+      const postOnce = async (opts) => {
+        const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const t = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
+        try {
+          const r = await fetch(url, { ...opts, signal: ctrl ? ctrl.signal : undefined });
+          const d = await r.json().catch(() => null);
+          return { ok: r.ok, status: r.status, data: d };
+        } catch (err) {
+          return { ok: false, status: 0, data: null };
+        } finally {
+          if (t) clearTimeout(t);
+        }
+      };
+      const jsonRes = await postOnce({
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (jsonRes.ok || jsonRes.data) return jsonRes;
+      const fd = new FormData();
+      Object.entries(payload || {}).forEach(([k, v]) => { if (v !== undefined && v !== null) fd.append(k, String(v)); });
+      return postOnce({ method: 'POST', headers: { Accept: 'application/json' }, body: fd });
+    }
+
     window.sendTestEmail = async function() {
       const ownerEmail = (document.getElementById('cms-owner-email')?.value || SITE_CONTENT.ownerEmail || 'pardeeprathore0999@outlook.com').trim();
+      const target = normalizeFormSubmitTarget(ownerEmail);
       const fields = { Message: 'Test order alert check from Kesari Sons Admin', Time: new Date().toLocaleString('en-IN') };
       showEmailDiagBox('warn', 'Sending test email to ' + ownerEmail + '... please wait up to 15s.');
+      let ownerSummary = '';
+      let ownerOk = false;
       try {
         const key = (document.getElementById('cms-web3-key')?.value || SITE_CONTENT.web3formsKey || '').trim();
         if (key) {
-          const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ access_key: key, subject: 'Kesari Sons test email (Web3Forms)', ...fields }) });
-          const d = await r.json().catch(() => ({}));
-          if (d.success) {
-            showEmailDiagBox('ok', '✓ Web3Forms test email sent cleanly! Check ' + ownerEmail + ' Inbox.');
-            return showToast('Test sent via Web3Forms!');
+          const r = await adminPostWithFallback('https://api.web3forms.com/submit', {
+            access_key: key,
+            subject: 'Kesari Sons test email (Web3Forms)',
+            from_name: 'Kesari Sons Admin Test',
+            email: ownerEmail.includes('@') ? ownerEmail : 'orders@kesarisons.shop',
+            ...fields
+          });
+          if (r.ok && r.data?.success) {
+            ownerOk = true;
+            ownerSummary = '✓ Web3Forms test email sent cleanly! Check ' + ownerEmail + ' Inbox.';
+          } else {
+            ownerSummary = '✗ Web3Forms failed: ' + (r.data?.message || 'HTTP ' + r.status + ' — Check Access Key.');
           }
-          showEmailDiagBox('err', 'Web3Forms failed: ' + (d.message || 'Check Access Key.'));
-          return showToast('Web3Forms error: ' + (d.message || 'Invalid key'));
-        }
-        const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-        const t = ctrl ? setTimeout(() => ctrl.abort(), 15000) : null;
-        const r = await fetch('https://formsubmit.co/ajax/' + encodeURIComponent(ownerEmail), {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ _subject: 'Kesari Sons Order Alert Test', _template: 'table', _captcha: 'false', ...fields }),
-          signal: ctrl ? ctrl.signal : undefined
-        });
-        if (t) clearTimeout(t);
-        const d = await r.json().catch(() => ({}));
-        const msgText = String(d.message || '');
-        if (d.success === true || d.success === 'true') {
-          showEmailDiagBox('ok', '✓ FormSubmit test delivered to ' + ownerEmail + '! (Also check Junk/Other folder once & mark Not Junk.)');
-          showToast('Test email sent!');
-        } else if (/activat/i.test(msgText)) {
-          showEmailDiagBox('warn', '⚠️ FormSubmit Activation Pending! Open ' + ownerEmail + ' Inbox & Junk/Spam right now and click "Activate Form" inside the FormSubmit email. Or paste a free Web3Forms key above (takes 30 sec, no spam issues).');
-          showToast('Check Inbox/Junk to Activate FormSubmit');
         } else {
-          showEmailDiagBox('warn', 'FormSubmit reply: ' + (msgText || 'HTTP ' + r.status + ' — Use "Direct Activate FormSubmit" button or free Web3Forms key above.'));
-          showToast(msgText || 'Check email activation status');
+          const r = await adminPostWithFallback('https://formsubmit.co/ajax/' + encodeURIComponent(target), {
+            _subject: 'Kesari Sons Order Alert Test',
+            _template: 'table',
+            _captcha: 'false',
+            ...fields
+          });
+          const d = r.data || {};
+          const msgText = String(d.message || '');
+          if (r.ok && (d.success === true || d.success === 'true')) {
+            ownerOk = true;
+            ownerSummary = '✓ FormSubmit test delivered to ' + ownerEmail + '! (Check Outlook Inbox & Junk/Other folder once & mark Not Junk.)';
+          } else if (d.activation === true || /activat/i.test(msgText)) {
+            ownerSummary = '⚠️ FormSubmit Activation Pending! Click "Direct Activate FormSubmit" below, then open ' + ownerEmail + ' Inbox/Junk and click "Activate Form". Or use a free Web3Forms Key above (30 sec, no Outlook spam issues).';
+          } else if (r.status === 0) {
+            ownerSummary = '✗ Network/CORS blocked AJAX test. Click "Direct Activate FormSubmit" below or test from live https://kesarisons.shop/admin.html.';
+          } else {
+            ownerSummary = '⚠️ FormSubmit reply: ' + (msgText || 'HTTP ' + r.status + ' — Try "Direct Activate FormSubmit" or add a free Web3Forms key above.');
+          }
         }
+
+        const ejsS = (document.getElementById('cms-ejs-service')?.value || SITE_CONTENT.emailjsServiceId || '').trim();
+        const ejsT = (document.getElementById('cms-ejs-template')?.value || SITE_CONTENT.emailjsTemplateId || '').trim();
+        const ejsP = (document.getElementById('cms-ejs-public')?.value || SITE_CONTENT.emailjsPublicKey || '').trim();
+        let ejsSummary = '';
+        if (ejsS && ejsT && ejsP && ownerEmail.includes('@')) {
+          const ej = await adminPostWithFallback('https://api.emailjs.com/api/v1.0/email/send', {
+            service_id: ejsS,
+            template_id: ejsT,
+            user_id: ejsP,
+            template_params: {
+              to_email: ownerEmail,
+              to_name: 'Kesari Sons Owner Test',
+              order_id: 'KS-TEST-101',
+              order_date: new Date().toLocaleString('en-IN'),
+              total_amount: '₹2,450',
+              payment_status: 'Payment Pending — Please Confirm on WhatsApp',
+              customer_mobile: '9876543210',
+              delivery_address: 'Johari Bazaar, Jaipur',
+              items_summary: 'Test Bracelet × 1 (₹2,450)',
+              receipt_html: '<p><strong>Kesari Sons Test Receipt:</strong> EmailJS customer alerts are working!</p>'
+            }
+          });
+          ejsSummary = ej.ok ? '\n✓ EmailJS test receipt delivered to ' + ownerEmail + '!' : '\n✗ EmailJS failed (HTTP ' + ej.status + ') — verify Service/Template/Public Key.';
+        }
+
+        showEmailDiagBox(ownerOk ? 'ok' : (ownerSummary.startsWith('✗') ? 'err' : 'warn'), ownerSummary + ejsSummary);
+        showToast(ownerOk ? 'Test email sent!' : 'Check Email Status Box details');
       } catch (e) {
         showEmailDiagBox('err', 'Network/Timeout blocked AJAX email check. Click "Direct Activate FormSubmit" below or open this page from https://kesarisons.shop/admin.html.');
         showToast('Network/Timeout — try Direct Activate button');
@@ -1743,10 +1817,11 @@
 
     window.triggerDirectFormSubmit = function() {
       const ownerEmail = (document.getElementById('cms-owner-email')?.value || SITE_CONTENT.ownerEmail || 'pardeeprathore0999@outlook.com').trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ownerEmail)) return showToast('Enter valid Owner Email first');
+      if (!isValidOwnerTarget(ownerEmail)) return showToast('Enter valid Owner Email first');
+      const target = normalizeFormSubmitTarget(ownerEmail);
       const form = document.createElement('form');
       form.method = 'POST';
-      form.action = 'https://formsubmit.co/' + encodeURIComponent(ownerEmail);
+      form.action = 'https://formsubmit.co/' + encodeURIComponent(target);
       form.target = '_blank';
       const addF = (n, v) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; form.appendChild(i); };
       addF('_subject', 'Kesari Sons Order Alert Activation');
