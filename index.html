@@ -1987,10 +1987,15 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
     }
 
     function getProductGallery(prod) {
-      return [
+      const photos = [
         { type: 'image', label: 'MAIN VIEW', src: prod.img, alt: prod.imgAlt || prod.name },
         { type: 'image', label: 'BEAD DETAIL', src: prod.img2 || prod.img, alt: prod.img2Alt || (prod.name + ' bead closeup') },
-        { type: 'image', label: 'STUDIO VIEW', src: prod.img3 || prod.img, alt: prod.img3Alt || (prod.name + ' studio view') },
+        { type: 'image', label: 'STUDIO VIEW', src: prod.img3 || prod.img, alt: prod.img3Alt || (prod.name + ' studio view') }
+      ];
+      if (prod.img4) photos.push({ type: 'image', label: 'WRIST / LIGHT', src: prod.img4, alt: prod.img4Alt || (prod.name + ' wrist daylight view') });
+      if (prod.img5) photos.push({ type: 'image', label: 'AUTHENTICITY', src: prod.img5, alt: prod.img5Alt || (prod.name + ' natural stone & packaging detail') });
+      return [
+        ...photos,
         ...[prod.vid1, prod.vid2].filter(Boolean).map((src, i) => ({ type: 'video', label: 'VIDEO 0' + (i + 1), src, alt: prod.name + ' video ' + (i + 1) }))
       ];
     }
@@ -2435,7 +2440,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       if (!el) return;
       if (prod) {
         const prodUrl = canonicalProductUrl(prod);
-        const imgs = [prod.img, prod.img2, prod.img3].filter(Boolean).map((src) => toAbsoluteSeoUrl(resolveStoreImage(src)));
+        const imgs = [...new Set([prod.img, prod.img2, prod.img3, prod.img4, prod.img5].filter(Boolean))].map((src) => toAbsoluteSeoUrl(resolveStoreImage(src)));
         el.textContent = JSON.stringify({
           '@context': 'https://schema.org',
           '@graph': [
@@ -2634,14 +2639,17 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       document.getElementById('pdp-main-container').innerHTML = `
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10">
           <div class="lg:col-span-6 space-y-3">
-            <div id="pdp-stage-wrapper" onmousemove="window.handleImageZoom(event)" onmouseleave="window.resetImageZoom()" class="zoom-container aspect-[4/5] rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
-              <img id="pdp-zoom-img" src="${esc(resolveStoreImage(prod.img))}" alt="${esc(prod.imgAlt || prod.name)}" class="w-full h-full object-cover" />
+            <div class="relative">
+              <div id="pdp-stage-wrapper" onmousemove="window.handleImageZoom(event)" onmouseleave="window.resetImageZoom()" class="zoom-container aspect-[4/5] rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+                <img id="pdp-zoom-img" src="${esc(resolveStoreImage(prod.img))}" alt="${esc(prod.imgAlt || prod.name)}" class="w-full h-full object-cover" />
+              </div>
+              <span id="pdp-photo-counter" class="pointer-events-none absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 border border-slate-200 text-obsidian text-[10px] font-bold tracking-wider shadow-sm">1 / ${gallery.length}</span>
             </div>
-            <div class="grid grid-cols-3 gap-2.5">
+            <div class="grid ${gallery.length >= 4 ? 'grid-cols-5' : 'grid-cols-3'} gap-1.5 sm:gap-2" style="display:grid;grid-template-columns:repeat(${gallery.length >= 4 ? 5 : 3},minmax(0,1fr));">
               ${gallery.map((m, idx) => `
-                <button type="button" onclick="window.selectPdpMedia(${prod.id}, ${idx})" class="aspect-square rounded-xl overflow-hidden border border-slate-300 hover:border-matteBlack relative bg-silverMist">
+                <button type="button" data-pdp-thumb="${idx}" onclick="window.selectPdpMedia(${prod.id}, ${idx})" class="pdp-thumb-btn aspect-square rounded-xl overflow-hidden border ${idx === 0 ? 'border-matteBlack ring-2 ring-matteBlack/25' : 'border-slate-300'} hover:border-matteBlack relative bg-silverMist transition">
                   ${m.type === 'video' ? `<video src="${esc(resolveStoreImage(m.src))}" muted playsinline preload="metadata" class="w-full h-full object-cover"></video>` : `<img src="${esc(resolveStoreImage(m.src))}" alt="${esc(m.alt || prod.name)}" class="w-full h-full object-cover" />`}
-                  <span class="absolute bottom-1 inset-x-1 bg-matteBlack/90 text-white text-[8px] uppercase py-0.5 text-center rounded">${esc(m.label)}</span>
+                  <span class="absolute bottom-1 inset-x-1 bg-matteBlack/90 text-white text-[7px] sm:text-[8px] uppercase py-0.5 text-center rounded truncate px-0.5">${esc(m.label)}</span>
                 </button>
               `).join('')}
             </div>
@@ -2665,7 +2673,25 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
               <button type="button" onclick="window.addToCart(${prod.id}, 1); window.toggleDrawer('cart-drawer', true);" class="btn-silver-primary py-3 text-xs uppercase tracking-[0.16em] font-semibold"><span>Add to Bag</span></button>
-              <a href="https://wa.me/918387003453?text=${encodeURIComponent('Namaste Kesari Sons, I want to enquire about: ' + prod.name)}" onclick="window.logProductEnquiry(${esc(JSON.stringify(prod.name))})" target="_blank" rel="noopener noreferrer" class="btn-silver-secondary py-3 text-xs uppercase tracking-[0.16em] font-semibold text-center flex items-center justify-center"><span>WhatsApp Enquiry</span></a>
+              <a href="https://wa.me/918387003453?text=${encodeURIComponent('Namaste Kesari Sons, I want to enquire / see daylight video for: ' + prod.name)}" onclick="window.logProductEnquiry(${esc(JSON.stringify(prod.name))})" target="_blank" rel="noopener noreferrer" class="btn-silver-secondary py-3 text-xs uppercase tracking-[0.16em] font-semibold text-center flex items-center justify-center"><span>Daylight Video / WhatsApp</span></a>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1 text-[11px]">
+              <div class="p-2.5 rounded-xl bg-silverMist border border-slate-200">
+                <p class="font-bold text-obsidian">✓ 100% Natural Undyed Stones</p>
+                <p class="text-[10px] text-slate-500 mt-0.5">Real mineral texture — no dyed glass.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-silverMist border border-slate-200">
+                <p class="font-bold text-obsidian">✓ Live Dispatch Video Check</p>
+                <p class="text-[10px] text-slate-500 mt-0.5">See your exact piece on WhatsApp before shipping.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-silverMist border border-slate-200">
+                <p class="font-bold text-obsidian">✓ 42 Johari Bazaar, Jaipur</p>
+                <p class="text-[10px] text-slate-500 mt-0.5">Direct heritage workshop since 1978.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-silverMist border border-slate-200">
+                <p class="font-bold text-obsidian">✓ Insured Shipping &amp; 7-Day Return</p>
+                <p class="text-[10px] text-slate-500 mt-0.5">Pan-India 2–4 day delivery in cushioned box.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -2676,12 +2702,21 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
     window.selectPdpMedia = function(prodId, idx) {
       const prod = PRODUCTS.find((p) => String(p.id) === String(prodId));
       if (!prod) return;
-      const m = getProductGallery(prod)[idx];
+      const gallery = getProductGallery(prod);
+      const m = gallery[idx];
       const stage = document.getElementById('pdp-stage-wrapper');
       if (!stage || !m) return;
       stage.innerHTML = m.type === 'video'
         ? `<video src="${esc(resolveStoreImage(m.src))}" controls autoplay muted loop playsinline class="w-full h-full object-cover"></video>`
         : `<img id="pdp-zoom-img" src="${esc(resolveStoreImage(m.src))}" alt="${esc(m.alt || prod.name)}" class="w-full h-full object-cover" />`;
+      const ctr = document.getElementById('pdp-photo-counter');
+      if (ctr) ctr.textContent = `${idx + 1} / ${gallery.length}`;
+      document.querySelectorAll('.pdp-thumb-btn').forEach((btn, i) => {
+        btn.classList.toggle('border-matteBlack', i === idx);
+        btn.classList.toggle('ring-2', i === idx);
+        btn.classList.toggle('ring-matteBlack/25', i === idx);
+        btn.classList.toggle('border-slate-300', i !== idx);
+      });
     };
 
     window.handleImageZoom = function(e) {
