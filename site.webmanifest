@@ -1,0 +1,18 @@
+{
+  "name": "Kesari Sons Jaipur — Natural Crystal & Pearl Bracelets",
+  "short_name": "Kesari Sons",
+  "description": "100% natural healing crystal, gemstone & freshwater baroque pearl bracelets with 92.5 sterling silver accents handcrafted in Johari Bazaar, Jaipur.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#18181B",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp",
+      "sizes": "1200x900",
+      "type": "image/webp"
+    }
+  ]
+}

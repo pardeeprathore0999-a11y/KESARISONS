@@ -9,8 +9,17 @@
   <meta name="supported-color-schemes" content="light" />
   <meta name="theme-color" content="#F8FAFC" />
   <link rel="canonical" href="https://kesarisons.shop/" />
+  <link rel="alternate" hreflang="en-IN" href="https://kesarisons.shop/" />
+  <link rel="alternate" hreflang="x-default" href="https://kesarisons.shop/" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://kesarisons.shop/sitemap.xml" />
   <link rel="alternate" type="text/plain" title="AI &amp; LLM Store Guide" href="https://kesarisons.shop/llms.txt" />
+  <link rel="alternate" type="text/plain" title="AI &amp; LLM Full Catalog" href="https://kesarisons.shop/llms-full.txt" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" as="image" href="/kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://formsubmit.co" crossorigin />
+  <link rel="preconnect" href="https://api.web3forms.com" crossorigin />
+  <link rel="preconnect" href="https://api.emailjs.com" crossorigin />
+  <link rel="dns-prefetch" href="https://api.postalpincode.in" />
   <meta id="dynamic-meta-desc" name="description" content="Shop 100% natural healing crystal, gemstone, and freshwater baroque pearl bracelets handcrafted in Johari Bazaar, Jaipur with 92.5 sterling silver accents. Retail & Wholesale." />
   <meta id="dynamic-meta-keywords" name="keywords" content="Crystal Bracelets Jaipur, Natural Gemstone Bracelets, Citrine Sunela Bracelet, Madagascar Rose Quartz Bracelet, Baroque Pearl Moti Bracelet, Lavender Amethyst Bracelet, Kesari Sons" />
   <meta name="author" content="Kesari Sons, Johari Bazaar, Jaipur" />
@@ -29,6 +38,9 @@
   <meta id="dynamic-og-title" property="og:title" content="Kesari Sons Jaipur | Natural Crystal, Gemstone & Pearl Bracelets" />
   <meta id="dynamic-og-desc" property="og:description" content="Shop 100% natural healing crystal, gemstone, and freshwater baroque pearl bracelets handcrafted in Johari Bazaar, Jaipur with 92.5 sterling silver accents. Retail & Wholesale." />
   <meta id="dynamic-og-image" property="og:image" content="https://kesarisons.shop/kesari-sons-jaipur-crystal-pearl-bracelets-hero.webp" />
+  <meta property="og:image:type" content="image/webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="900" />
   <meta property="og:image:alt" content="Curated natural gemstone and freshwater baroque pearl bracelets by Kesari Sons Jaipur" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta id="dynamic-tw-url" name="twitter:url" content="https://kesarisons.shop/" />
@@ -39,7 +51,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["JewelryStore", "LocalBusiness", "Organization"],
+      "@type": ["JewelryStore", "LocalBusiness", "Organization", "Store"],
       "@id": "https://kesarisons.shop/#organization",
       "name": "Kesari Sons",
       "alternateName": "Kesari Sons Jaipur",
@@ -54,7 +66,10 @@
       "email": "pardeeprathore0999@outlook.com",
       "priceRange": "₹1,390 - ₹2,650",
       "currenciesAccepted": "INR, USD, GBP, CAD, AUD, AED, EUR",
+      "paymentAccepted": "WhatsApp Order Confirmation, Bank Transfer, Direct Studio Pickup",
       "areaServed": ["IN", "US", "GB", "CA", "AU", "AE", "EU"],
+      "hasMap": "https://maps.google.com/?q=26.9196,75.8260",
+      "foundingLocation": { "@type": "Place", "name": "Johari Bazaar, Jaipur, India" },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "42 Johari Bazaar",
@@ -68,6 +83,19 @@
         "latitude": 26.9196,
         "longitude": 75.8260
       },
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:30",
+        "closes": "20:00"
+      }],
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "telephone": "+918387003453",
+        "contactType": "customer service",
+        "areaServed": ["IN", "US", "GB", "CA", "AU", "AE"],
+        "availableLanguage": ["English", "Hindi"]
+      }],
       "knowsAbout": [
         "Natural Healing Crystal Bracelets",
         "Freshwater Baroque Pearl Jewelry",
@@ -87,6 +115,7 @@
       "@id": "https://kesarisons.shop/#website",
       "url": "https://kesarisons.shop/",
       "name": "Kesari Sons Jaipur",
+      "inLanguage": "en-IN",
       "publisher": { "@id": "https://kesarisons.shop/#organization" },
       "potentialAction": {
         "@type": "SearchAction",
@@ -95,20 +124,41 @@
       }
     },
     {
+      "@type": "CollectionPage",
+      "@id": "https://kesarisons.shop/#webpage",
+      "url": "https://kesarisons.shop/",
+      "name": "Kesari Sons Jaipur | Natural Crystal, Gemstone & Pearl Bracelets",
+      "description": "Shop 100% natural healing crystal, gemstone, and freshwater baroque pearl bracelets handcrafted in Johari Bazaar, Jaipur with 92.5 sterling silver accents. Retail & Wholesale.",
+      "isPartOf": { "@id": "https://kesarisons.shop/#website" },
+      "about": { "@id": "https://kesarisons.shop/#organization" },
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", "#crystal-faq-section summary", "#crystal-faq-section p"]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kesarisons.shop/" },
+        { "@type": "ListItem", "position": 2, "name": "Natural Crystal & Pearl Bracelets", "item": "https://kesarisons.shop/#full-catalog-section" }
+      ]
+    },
+    {
       "@type": "ItemList",
       "@id": "https://kesarisons.shop/#catalog",
       "name": "Natural Crystal, Gemstone & Pearl Bracelets Collection",
       "numberOfItems": 9,
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Aravalli Trio Crystal Stack (Set of 3)", "sku": "KS-001", "category": "Multi-Crystal Stacks", "material": "Natural Green Moss Agate, Rose Quartz & Prehnite with 92.5 Silver", "image": "https://kesarisons.shop/aravalli-trio-crystal-bracelet-stack-925-silver.webp", "url": "https://kesarisons.shop/#product/aravalli-trio-crystal-bracelet-stack-925-silver", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "2450", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/aravalli-trio-crystal-bracelet-stack-925-silver"}}},
-        {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Baroque Pearl & Clear Quartz Bracelet", "sku": "KS-002", "category": "Freshwater Pearls", "material": "Organic Freshwater Baroque Pearls & Faceted Clear Quartz", "image": "https://kesarisons.shop/freshwater-baroque-pearl-clear-quartz-bracelet.webp", "url": "https://kesarisons.shop/#product/freshwater-baroque-pearl-clear-quartz-bracelet", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1850", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/freshwater-baroque-pearl-clear-quartz-bracelet"}}},
-        {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Golden Citrine Abundance Bracelet", "sku": "KS-003", "category": "Healing Crystals", "material": "10mm Natural Honey-Gold Citrine Quartz (Sunela)", "image": "https://kesarisons.shop/natural-golden-citrine-abundance-bracelet.webp", "url": "https://kesarisons.shop/#product/natural-golden-citrine-abundance-bracelet", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1650", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/natural-golden-citrine-abundance-bracelet"}}},
-        {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Yin-Yang White Howlite & Blue Goldstone Duo", "sku": "KS-004", "category": "Unisex & Couple Sets", "material": "8mm Natural Marbled White Howlite & Midnight Blue Goldstone", "image": "https://kesarisons.shop/white-howlite-blue-goldstone-couple-bracelet-set.webp", "url": "https://kesarisons.shop/#product/white-howlite-blue-goldstone-couple-bracelet-set", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1550", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/white-howlite-blue-goldstone-couple-bracelet-set"}}},
-        {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Peach Moonstone & Grey Agate Luxe Stack", "sku": "KS-005", "category": "Multi-Crystal Stacks", "material": "Natural Peach Moonstone, Botswanan Grey Agate & 18K Gold-Plated Charm", "image": "https://kesarisons.shop/peach-moonstone-grey-agate-luxe-bracelet-stack.webp", "url": "https://kesarisons.shop/#product/peach-moonstone-grey-agate-luxe-bracelet-stack", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "2650", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/peach-moonstone-grey-agate-luxe-bracelet-stack"}}},
-        {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Lavender Amethyst Serenity Bracelet", "sku": "KS-006", "category": "Healing Crystals", "material": "10mm Unheated Pastel Lavender Amethyst Quartz", "image": "https://kesarisons.shop/lavender-amethyst-serenity-crystal-bracelet.webp", "url": "https://kesarisons.shop/#product/lavender-amethyst-serenity-crystal-bracelet", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1450", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/lavender-amethyst-serenity-crystal-bracelet"}}},
-        {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Madagascar Rose Quartz Love Bracelet", "sku": "KS-007", "category": "Healing Crystals", "material": "10mm Translucent Madagascar Rose Quartz", "image": "https://kesarisons.shop/madagascar-rose-quartz-love-bracelet.webp", "url": "https://kesarisons.shop/#product/madagascar-rose-quartz-love-bracelet", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1390", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/madagascar-rose-quartz-love-bracelet"}}},
-        {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "Lilac Chalcedony Tranquility Bracelet", "sku": "KS-008", "category": "Single Strand Classics", "material": "10mm Translucent Lavender-Blue Chalcedony", "image": "https://kesarisons.shop/lilac-chalcedony-tranquility-bracelet.webp", "url": "https://kesarisons.shop/#product/lilac-chalcedony-tranquility-bracelet", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1490", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/lilac-chalcedony-tranquility-bracelet"}}},
-        {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "Pink Kunzite & Peafowl Agate Contrast Pair", "sku": "KS-009", "category": "Unisex & Couple Sets", "material": "8mm Sakura-Pink Kunzite & Iridescent Peafowl Agate", "image": "https://kesarisons.shop/pink-kunzite-peafowl-agate-contrast-bracelet-duo.webp", "url": "https://kesarisons.shop/#product/pink-kunzite-peafowl-agate-contrast-bracelet-duo", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1950", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/#product/pink-kunzite-peafowl-agate-contrast-bracelet-duo"}}}
+        {"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Aravalli Trio Crystal Stack (Set of 3)", "sku": "KS-001", "category": "Multi-Crystal Stacks", "material": "Natural Green Moss Agate, Rose Quartz & Prehnite with 92.5 Silver", "image": "https://kesarisons.shop/aravalli-trio-crystal-bracelet-stack-925-silver.webp", "url": "https://kesarisons.shop/product/aravalli-trio-crystal-bracelet-stack-925-silver/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "2450", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/aravalli-trio-crystal-bracelet-stack-925-silver/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Baroque Pearl & Clear Quartz Bracelet", "sku": "KS-002", "category": "Freshwater Pearls", "material": "Organic Freshwater Baroque Pearls & Faceted Clear Quartz", "image": "https://kesarisons.shop/freshwater-baroque-pearl-clear-quartz-bracelet.webp", "url": "https://kesarisons.shop/product/freshwater-baroque-pearl-clear-quartz-bracelet/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1850", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/freshwater-baroque-pearl-clear-quartz-bracelet/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Golden Citrine Abundance Bracelet", "sku": "KS-003", "category": "Healing Crystals", "material": "10mm Natural Honey-Gold Citrine Quartz (Sunela)", "image": "https://kesarisons.shop/natural-golden-citrine-abundance-bracelet.webp", "url": "https://kesarisons.shop/product/natural-golden-citrine-abundance-bracelet/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1650", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/natural-golden-citrine-abundance-bracelet/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Yin-Yang White Howlite & Blue Goldstone Duo", "sku": "KS-004", "category": "Unisex & Couple Sets", "material": "8mm Natural Marbled White Howlite & Midnight Blue Goldstone", "image": "https://kesarisons.shop/white-howlite-blue-goldstone-couple-bracelet-set.webp", "url": "https://kesarisons.shop/product/white-howlite-blue-goldstone-couple-bracelet-set/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1550", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/white-howlite-blue-goldstone-couple-bracelet-set/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Peach Moonstone & Grey Agate Luxe Stack", "sku": "KS-005", "category": "Multi-Crystal Stacks", "material": "Natural Peach Moonstone, Botswanan Grey Agate & 18K Gold-Plated Charm", "image": "https://kesarisons.shop/peach-moonstone-grey-agate-luxe-bracelet-stack.webp", "url": "https://kesarisons.shop/product/peach-moonstone-grey-agate-luxe-bracelet-stack/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "2650", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/peach-moonstone-grey-agate-luxe-bracelet-stack/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Lavender Amethyst Serenity Bracelet", "sku": "KS-006", "category": "Healing Crystals", "material": "10mm Unheated Pastel Lavender Amethyst Quartz", "image": "https://kesarisons.shop/lavender-amethyst-serenity-crystal-bracelet.webp", "url": "https://kesarisons.shop/product/lavender-amethyst-serenity-crystal-bracelet/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1450", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/lavender-amethyst-serenity-crystal-bracelet/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Madagascar Rose Quartz Love Bracelet", "sku": "KS-007", "category": "Healing Crystals", "material": "10mm Translucent Madagascar Rose Quartz", "image": "https://kesarisons.shop/madagascar-rose-quartz-love-bracelet.webp", "url": "https://kesarisons.shop/product/madagascar-rose-quartz-love-bracelet/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1390", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/madagascar-rose-quartz-love-bracelet/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "Lilac Chalcedony Tranquility Bracelet", "sku": "KS-008", "category": "Single Strand Classics", "material": "10mm Translucent Lavender-Blue Chalcedony", "image": "https://kesarisons.shop/lilac-chalcedony-tranquility-bracelet.webp", "url": "https://kesarisons.shop/product/lilac-chalcedony-tranquility-bracelet/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1490", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/lilac-chalcedony-tranquility-bracelet/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}},
+        {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "Pink Kunzite & Peafowl Agate Contrast Pair", "sku": "KS-009", "category": "Unisex & Couple Sets", "material": "8mm Sakura-Pink Kunzite & Iridescent Peafowl Agate", "image": "https://kesarisons.shop/pink-kunzite-peafowl-agate-contrast-bracelet-duo.webp", "url": "https://kesarisons.shop/product/pink-kunzite-peafowl-agate-contrast-bracelet-duo/", "brand": {"@type": "Brand", "name": "Kesari Sons"}, "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "1950", "priceValidUntil": "2027-12-31", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://kesarisons.shop/product/pink-kunzite-peafowl-agate-contrast-bracelet-duo/", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 4, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "IN", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 7, "returnMethod": "https://schema.org/ReturnByMail"}}}}
       ]
     },
     {
@@ -2157,8 +2207,8 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
               </button>
             </div>
             <div class="px-0.5 text-center sm:text-left space-y-1">
-              <h3 onclick="window.openProductPage(${p.id})" class="section-heading-serif text-base sm:text-lg font-semibold text-obsidian hover:text-silverSlate cursor-pointer leading-snug line-clamp-2">
-                ${esc(p.name)}
+              <h3 class="section-heading-serif text-base sm:text-lg font-semibold text-obsidian leading-snug line-clamp-2">
+                <a href="/product/${encodeURIComponent(slugOf(p))}/" onclick="event.preventDefault(); window.openProductPage(${p.id});" class="hover:text-silverSlate cursor-pointer">${esc(p.name)}</a>
               </h3>
               ${p.tag ? `<p class="ks-card-tag">${esc(p.tag)}</p>` : ''}
               <p class="text-xs sm:text-sm font-bold text-obsidian">
@@ -2182,12 +2232,12 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       const reel = document.getElementById('quick-reel-track');
       if (reel) {
         reel.innerHTML = PRODUCTS.map((p) => `
-          <div onclick="window.openProductPage(${p.id})" class="w-[110px] sm:w-[140px] shrink-0 cursor-pointer group text-center space-y-1.5">
+          <a href="/product/${encodeURIComponent(slugOf(p))}/" onclick="event.preventDefault(); window.openProductPage(${p.id});" class="w-[110px] sm:w-[140px] shrink-0 cursor-pointer group text-center space-y-1.5 block">
             <div class="aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 bg-silverMist shadow-sm">
               <img src="${esc(resolveStoreImage(p.img))}" alt="${esc(p.imgAlt || p.name)}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
             </div>
             <p class="text-[11px] text-obsidian font-medium line-clamp-2 leading-tight group-hover:text-silverSlate">${esc(p.name)}</p>
-          </div>
+          </a>
         `).join('');
       }
 
@@ -2345,34 +2395,64 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
         a: 'Gently roll stretch bracelets over your hand instead of pulling the elastic, avoid direct perfume or harsh chemicals on pearls and silver spacers, and wipe 92.5 silver accents with a soft dry cloth.'
       }
     ];
+    function buildOfferEnhancements(prodUrl, priceInr) {
+      return {
+        '@type': 'Offer',
+        url: prodUrl,
+        priceCurrency: 'INR',
+        price: String(priceInr),
+        priceValidUntil: '2027-12-31',
+        itemCondition: 'https://schema.org/NewCondition',
+        availability: 'https://schema.org/InStock',
+        seller: { '@type': 'Organization', '@id': CANONICAL_ORIGIN + '/#organization', name: 'Kesari Sons, Johari Bazaar Jaipur' },
+        shippingDetails: {
+          '@type': 'OfferShippingDetails',
+          shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'INR' },
+          shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'IN' },
+          deliveryTime: {
+            '@type': 'ShippingDeliveryTime',
+            handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+            transitTime: { '@type': 'QuantitativeValue', minValue: 2, maxValue: 4, unitCode: 'DAY' }
+          }
+        },
+        hasMerchantReturnPolicy: {
+          '@type': 'MerchantReturnPolicy',
+          applicableCountry: 'IN',
+          returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+          merchantReturnDays: 7,
+          returnMethod: 'https://schema.org/ReturnByMail',
+          returnFees: 'https://schema.org/FreeReturn'
+        }
+      };
+    }
+
+    function canonicalProductUrl(prod) {
+      return CANONICAL_ORIGIN + '/product/' + encodeURIComponent(slugOf(prod)) + '/';
+    }
+
     function updateStructuredData(prod) {
       const el = document.getElementById('dynamic-jsonld');
       if (!el) return;
       if (prod) {
-        const slug = encodeURIComponent(slugOf(prod));
-        const prodUrl = CANONICAL_ORIGIN + (usePathUrls ? '/product/' : '/#product/') + slug;
+        const prodUrl = canonicalProductUrl(prod);
         const imgs = [prod.img, prod.img2, prod.img3].filter(Boolean).map((src) => toAbsoluteSeoUrl(resolveStoreImage(src)));
         el.textContent = JSON.stringify({
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'Product',
+              '@id': prodUrl + '#product',
               name: prod.seoH1 || prod.name,
               image: imgs,
               url: prodUrl,
               description: prod.seoDesc || prod.desc,
               sku: 'KS-' + String(prod.id).padStart(3, '0'),
+              mpn: 'KS-' + String(prod.id).padStart(3, '0'),
               category: prod.category,
               material: prod.material,
               brand: { '@type': 'Brand', name: 'Kesari Sons' },
-              offers: {
-                '@type': 'Offer',
-                url: prodUrl,
-                priceCurrency: 'INR',
-                price: String(prod.baseInr),
-                availability: 'https://schema.org/InStock',
-                seller: { '@type': 'Organization', name: 'Kesari Sons, Johari Bazaar Jaipur' }
-              }
+              countryOfOrigin: { '@type': 'Country', name: 'India' },
+              offers: buildOfferEnhancements(prodUrl, prod.baseInr)
             },
             {
               '@type': 'BreadcrumbList',
@@ -2389,7 +2469,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
           '@context': 'https://schema.org',
           '@graph': [
             {
-              '@type': ['JewelryStore', 'LocalBusiness', 'Organization'],
+              '@type': ['JewelryStore', 'LocalBusiness', 'Organization', 'Store'],
               '@id': CANONICAL_ORIGIN + '/#organization',
               name: 'Kesari Sons',
               alternateName: 'Kesari Sons Jaipur',
@@ -2401,17 +2481,66 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
               email: 'pardeeprathore0999@outlook.com',
               priceRange: '₹1,390 - ₹2,650',
               currenciesAccepted: 'INR, USD, GBP, CAD, AUD, AED, EUR',
+              paymentAccepted: 'WhatsApp Order Confirmation, Bank Transfer, Direct Studio Pickup',
               areaServed: ['IN', 'US', 'GB', 'CA', 'AU', 'AE', 'EU'],
+              hasMap: 'https://maps.google.com/?q=26.9196,75.8260',
+              foundingLocation: { '@type': 'Place', name: 'Johari Bazaar, Jaipur, India' },
               address: { '@type': 'PostalAddress', streetAddress: '42 Johari Bazaar', addressLocality: 'Jaipur', addressRegion: 'Rajasthan', postalCode: '302003', addressCountry: 'IN' },
-              geo: { '@type': 'GeoCoordinates', latitude: 26.9196, longitude: 75.8260 }
+              geo: { '@type': 'GeoCoordinates', latitude: 26.9196, longitude: 75.8260 },
+              openingHoursSpecification: [{
+                '@type': 'OpeningHoursSpecification',
+                dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                opens: '10:30',
+                closes: '20:00'
+              }],
+              contactPoint: [{
+                '@type': 'ContactPoint',
+                telephone: '+918387003453',
+                contactType: 'customer service',
+                areaServed: ['IN', 'US', 'GB', 'CA', 'AU', 'AE'],
+                availableLanguage: ['English', 'Hindi']
+              }],
+              knowsAbout: [
+                'Natural Healing Crystal Bracelets',
+                'Freshwater Baroque Pearl Jewelry',
+                '92.5 Sterling Silver Accented Bracelets',
+                'Golden Citrine Sunela Bracelets',
+                'Madagascar Rose Quartz Bracelets',
+                'Lavender Amethyst Jamunia Bracelets',
+                'Peach Moonstone Chandramani Stacks',
+                'Wholesale Gemstone Jewelry Jaipur'
+              ],
+              sameAs: ['https://wa.me/918387003453']
             },
             {
               '@type': 'WebSite',
               '@id': CANONICAL_ORIGIN + '/#website',
               url: CANONICAL_ORIGIN + '/',
               name: 'Kesari Sons Jaipur',
+              inLanguage: 'en-IN',
               publisher: { '@id': CANONICAL_ORIGIN + '/#organization' },
               potentialAction: { '@type': 'SearchAction', target: CANONICAL_ORIGIN + '/?q={search_term_string}', 'query-input': 'required name=search_term_string' }
+            },
+            {
+              '@type': 'CollectionPage',
+              '@id': CANONICAL_ORIGIN + '/#webpage',
+              url: CANONICAL_ORIGIN + '/',
+              name: SITE_META.title,
+              description: SITE_META.desc,
+              isPartOf: { '@id': CANONICAL_ORIGIN + '/#website' },
+              about: { '@id': CANONICAL_ORIGIN + '/#organization' },
+              inLanguage: 'en-IN',
+              speakable: {
+                '@type': 'SpeakableSpecification',
+                cssSelector: ['h1', '#crystal-faq-section summary', '#crystal-faq-section p']
+              }
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: CANONICAL_ORIGIN + '/' },
+                { '@type': 'ListItem', position: 2, name: 'Natural Crystal & Pearl Bracelets', item: CANONICAL_ORIGIN + '/#full-catalog-section' }
+              ]
             },
             {
               '@type': 'ItemList',
@@ -2419,7 +2548,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
               name: 'Natural Crystal, Gemstone & Pearl Bracelets Collection',
               numberOfItems: PRODUCTS.length,
               itemListElement: PRODUCTS.map((p, idx) => {
-                const pUrl = CANONICAL_ORIGIN + '/#product/' + encodeURIComponent(slugOf(p));
+                const pUrl = canonicalProductUrl(p);
                 return {
                   '@type': 'ListItem',
                   position: idx + 1,
@@ -2432,7 +2561,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
                     image: toAbsoluteSeoUrl(p.img),
                     url: pUrl,
                     brand: { '@type': 'Brand', name: 'Kesari Sons' },
-                    offers: { '@type': 'Offer', priceCurrency: 'INR', price: String(p.baseInr), availability: 'https://schema.org/InStock', url: pUrl }
+                    offers: buildOfferEnhancements(pUrl, p.baseInr)
                   }
                 };
               })
@@ -2455,9 +2584,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       const ds = desc || SITE_META.desc;
       const kw = keywords || SITE_META.keywords;
       const imgAbs = toAbsoluteSeoUrl(prod ? resolveStoreImage(prod.img) : resolveStoreImage(SITE_META.image));
-      const pageAbs = prod
-        ? (CANONICAL_ORIGIN + (usePathUrls ? '/product/' : '/#product/') + encodeURIComponent(slugOf(prod)))
-        : (CANONICAL_ORIGIN + '/');
+      const pageAbs = prod ? canonicalProductUrl(prod) : (CANONICAL_ORIGIN + '/');
       document.title = t;
       const d = document.querySelector('meta[name="description"]'); if (d) d.content = ds;
       const k = document.querySelector('meta[name="keywords"]'); if (k) k.content = kw;
@@ -2494,7 +2621,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       const slug = slugOf(prod);
       if (updateUrl) setUrl(usePathUrls ? '/product/' + encodeURIComponent(slug) : '#product/' + encodeURIComponent(slug));
       setPageMeta(prod.metaTitle || prod.seoTitle || (prod.name + ' | Kesari Sons Jaipur'), prod.metaDesc || prod.seoDesc || prod.desc, prod.seoKeywords, prod);
-      setCanonical(usePathUrls ? '/product/' + encodeURIComponent(slug) : '/');
+      setCanonical('/product/' + encodeURIComponent(slug) + '/');
 
       document.getElementById('pdp-breadcrumb-bar').innerHTML = `
         <div class="flex flex-wrap items-center gap-2 text-slate-500">
@@ -3037,7 +3164,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       window.print();
     };
 
-    window.initiateRazorpayCheckout = async function(e) {
+    window.initiateRazorpayCheckout = function(e) {
       e.preventDefault();
       const { lineItems, payableInr, totalQty, savedInr } = calculateCartTotals();
       if (!lineItems.length) return showToast('Your bag is empty');
@@ -3050,20 +3177,14 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       const address = document.getElementById('cust-address').value.trim();
       const fullAddress = `${address}, ${city} - ${pincode}`;
       const orderDate = new Date().toLocaleString('en-IN');
-      const generatedOrderId = 'KS-' + Date.now().toString().slice(-8);
+      const orderId = 'KS-' + Date.now().toString().slice(-8);
       const paymentStatus = 'Payment Pending — Please Confirm on WhatsApp';
 
       const payBtn = document.getElementById('razorpay-pay-btn');
       const btnLbl = document.getElementById('checkout-btn-label');
-      if (payBtn?.disabled) return;
-      if (payBtn) payBtn.disabled = true;
-      if (btnLbl) btnLbl.textContent = 'Confirming Order...';
-
-      let orderId = generatedOrderId;
-      let notifyStatus = { ownerNotified: false, customerEmailSent: false, customerWhatsappSent: false, backendUsed: false };
 
       const orderPayload = {
-        orderId: generatedOrderId,
+        orderId,
         name,
         mobile,
         email,
@@ -3079,14 +3200,6 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
         utr: ''
       };
       const receiptHtml = buildDynamicOrderReceiptHtml(orderPayload);
-
-      try {
-        const result = await sendOrderNotifications(orderPayload, receiptHtml);
-        if (result?.orderId) orderId = result.orderId;
-        if (result?.notifyStatus) notifyStatus = result.notifyStatus;
-      } finally {
-        if (payBtn) payBtn.disabled = false;
-      }
 
       const finalOrder = { ...orderPayload, orderId, status: paymentStatus };
       try {
@@ -3104,6 +3217,8 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       persistState();
       window.renderCart();
       window.toggleDrawer('cart-drawer', false);
+      if (payBtn) payBtn.disabled = false;
+      if (btnLbl) btnLbl.textContent = 'Confirm & Place Order';
 
       const waCopyMsg = [
         'Order Confirmed: ' + orderId,
@@ -3117,22 +3232,31 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       ].join('\n');
       const waCopyUrl = 'https://wa.me/918387003453?text=' + encodeURIComponent(waCopyMsg);
 
-      const notifyLine = notifyStatus.ownerNotified && notifyStatus.customerEmailSent
-        ? 'Store email alert & customer receipt sent automatically!'
-        : notifyStatus.ownerNotified
-          ? 'Store order alert sent! Please confirm payment on WhatsApp for priority dispatch.'
-          : notifyStatus.needsActivation
-            ? 'Your order is saved! Owner email activation is pending — tap "Confirm Payment on WhatsApp" below for instant confirmation.'
-            : 'Your order is saved! Please tap "Confirm Payment on WhatsApp" below so our Jaipur team confirms right away.';
-
-      const emailBadgeClass = notifyStatus.ownerNotified ? 'ks-email-badge-ok' : 'ks-email-badge-warn';
-      const emailBadgeText = notifyStatus.ownerNotified && notifyStatus.customerEmailSent
-        ? '✓ Email Alerts Delivered (Store & Customer)'
-        : notifyStatus.ownerNotified
-          ? `✓ Store Order Email Sent${notifyStatus.provider ? ' via ' + notifyStatus.provider : ''}`
-          : notifyStatus.needsActivation
-            ? '⚠ Store Email Needs 1-Time Outlook Activation (or Web3Forms Key)'
-            : '⏳ Store Email Unconfirmed — Use WhatsApp Confirmation Below';
+      // Fire owner & customer emails immediately without blocking the UI
+      Promise.resolve().then(() => sendOrderNotifications(orderPayload, receiptHtml)).then((res) => {
+        const st = res?.notifyStatus || {};
+        const lineEl = document.getElementById('order-email-status-line');
+        const pillEl = document.getElementById('order-email-status-pill');
+        if (lineEl) {
+          lineEl.textContent = st.ownerNotified && st.customerEmailSent
+            ? 'Store email alert & customer receipt sent automatically!'
+            : st.ownerNotified
+              ? 'Store order alert sent! Please confirm payment on WhatsApp for priority dispatch.'
+              : st.needsActivation
+                ? 'Your order is saved! Owner email activation is pending — tap "Confirm Payment on WhatsApp" below for instant confirmation.'
+                : 'Your order is saved! Please tap "Confirm Payment on WhatsApp" below so our Jaipur team confirms right away.';
+        }
+        if (pillEl) {
+          pillEl.className = st.ownerNotified ? 'ks-email-badge-ok' : 'ks-email-badge-warn';
+          pillEl.textContent = st.ownerNotified && st.customerEmailSent
+            ? '✓ Email Alerts Delivered (Store & Customer)'
+            : st.ownerNotified
+              ? `✓ Store Order Email Sent${st.provider ? ' via ' + st.provider : ''}`
+              : st.needsActivation
+                ? '⚠ Store Email Needs 1-Time Outlook Activation (or Web3Forms Key)'
+                : '⏳ Store Email Unconfirmed — Use WhatsApp Confirmation Below';
+        }
+      }).catch(() => {});
 
       document.getElementById('order-success-page-content').innerHTML = `
         <div class="ks-pop-in space-y-5">
@@ -3155,9 +3279,9 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
               Done • Order Confirmed
             </span>
             <h1 class="section-heading-serif text-3xl sm:text-4xl font-semibold text-obsidian mt-3">Congratulations, ${esc(name)}!</h1>
-            <p class="text-sm text-slate-600 mt-1.5 max-w-lg mx-auto">${esc(notifyLine)}</p>
+            <p id="order-email-status-line" class="text-sm text-slate-600 mt-1.5 max-w-lg mx-auto">Order saved instantly! Sending store order alert &amp; preparing WhatsApp confirmation...</p>
             <div class="mt-2.5 flex justify-center">
-              <span id="order-email-status-pill" class="${emailBadgeClass}">${esc(emailBadgeText)}</span>
+              <span id="order-email-status-pill" class="ks-email-badge-warn">⏳ Sending Store Order Email Alert...</span>
             </div>
           </div>
 
@@ -3392,14 +3516,43 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       document.addEventListener('visibilitychange', checkForUpdates);
       window.addEventListener('storage', (e) => { if (e.key === CMS_STORAGE_KEY) checkForUpdates(); });
     }
+    function handleSearchAndQueryParams() {
+      const qs = new URLSearchParams(location.search);
+      const q = (qs.get('q') || '').trim();
+      const prodParam = (qs.get('product') || '').trim();
+      const addParam = (qs.get('add') || '').trim();
+      if (addParam) {
+        const match = PRODUCTS.find((p) => String(p.id) === addParam || slugOf(p) === addParam);
+        if (match) {
+          window.addToCart(match.id, 1);
+          window.toggleDrawer('cart-drawer', true);
+        }
+      }
+      if (prodParam) {
+        const match = PRODUCTS.find((p) => String(p.id) === prodParam || slugOf(p) === prodParam);
+        if (match) window.openProductPage(match.id, false);
+      } else if (q) {
+        window.openModal('search-modal');
+        const input = document.getElementById('live-search-input');
+        if (input) {
+          input.value = q;
+          window.handleLiveSearch(q);
+        }
+      }
+    }
+
     function openProductFromPath() {
       const pathMatch=location.pathname.match(/^\/product\/([^/]+)\/?$/);
       const hashMatch=location.hash.match(/^#product\/(.+)$/);
+      const queryProd=new URLSearchParams(location.search).get('product');
       const match=pathMatch || hashMatch;
-      if(match) { let slug=match[1]; try { slug=decodeURIComponent(slug); } catch(e) {} const p=PRODUCTS.find(x=>slugOf(x)===slug); if(p) window.openProductPage(p.id,false); }
+      let slug=match ? match[1] : (queryProd || '');
+      if(slug) { try { slug=decodeURIComponent(slug); } catch(e) {} const p=PRODUCTS.find(x=>slugOf(x)===slug || String(x.id)===slug); if(p) window.openProductPage(p.id,false); }
     }
     function restoreRouteFromLocation() {
-      if (isProductUrl()) return openProductFromPath();
+      if (isProductUrl() || new URLSearchParams(location.search).has('product')) return openProductFromPath();
+      const q = (new URLSearchParams(location.search).get('q') || '').trim();
+      if (q) return handleSearchAndQueryParams();
       const anchor = location.hash.slice(1);
       if (anchor && document.getElementById(anchor)) window.navigateToSection(anchor);
       else window.switchMainView('storefront');
@@ -3422,6 +3575,7 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       drawStore();
       initFooterAnimations();
       openProductFromPath();
+      handleSearchAndQueryParams();
       if (!usesApi) startLiveUpdates();
       if (window.lucide) window.lucide.createIcons();
     });
