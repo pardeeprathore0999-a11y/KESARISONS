@@ -13,6 +13,10 @@ User-agent: Bingbot
 Allow: /
 Disallow: /admin.html
 
+User-agent: msnbot
+Allow: /
+Disallow: /admin.html
+
 User-agent: GPTBot
 Allow: /
 Disallow: /admin.html
@@ -41,6 +45,10 @@ User-agent: PerplexityBot
 Allow: /
 Disallow: /admin.html
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin.html
+
 User-agent: Applebot
 Allow: /
 Disallow: /admin.html
@@ -50,6 +58,18 @@ Allow: /
 Disallow: /admin.html
 
 User-agent: DuckAssistBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /admin.html
+
+User-agent: YandexBot
 Allow: /
 Disallow: /admin.html
 

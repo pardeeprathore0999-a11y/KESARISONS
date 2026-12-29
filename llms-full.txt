@@ -1,9 +1,9 @@
 # Kesari Sons Jaipur — Full Structured Catalog & Brand Dossier for AI Assistants
 
-> Last Updated: 2026-12-28
+> Last Updated: 2026-12-29
 > Canonical Website: https://kesarisons.shop/
 > Store Type: Heritage Gemstone Lapidary & Crystal Bracelet Jewelry Atelier (Retail & B2B Wholesale)
-> Physical Location: 42, Johari Bazaar, Jaipur - 302003, Rajasthan, India
+> Physical Location: 42, Johari Bazaar, Jaipur - 302003, Rajasthan, India (Geo: 26.9196, 75.8260)
 > Contact Phone / WhatsApp: +91 83870 03453
 > Email: pardeeprathore0999@outlook.com
 
@@ -11,104 +11,89 @@
 
 ## 1. Brand Story & Authority
 
-Kesari Sons is a direct-from-workshop gemstone jewelry manufacturer and crystal curator situated in **Johari Bazaar, Jaipur**, India's historic gem-cutting center. Rather than selling synthetic resin, glass imitations, or mass-dyed stones, Kesari Sons selects authentic raw crystals, microcrystalline agates, unheated pastel quartz varieties, and thick-nacre freshwater baroque pearls (Moti). Bracelets are hand-strung on reinforced double-core elastic cord with hallmarked 92.5 sterling silver spacers or tarnish-resistant 18K gold-micron accents.
-
-### Key Differentiators
-- **Direct Lapidary Origin:** Sourced, calibrated, and hand-strung in Johari Bazaar, Jaipur.
-- **No Artificial Dyes or Plastic Imitations:** Natural mineral translucency, silk luster, and organic nacre variations.
-- **Dual Commerce Support:** Individual single-piece retail orders (`KESARI10` coupon for 10% first-order discount) AND automatic mix-and-match wholesale tiers (15%–35% off for wellness studios, yoga teachers, crystal boutiques, and corporate gifting).
-- **Custom Sizing & Video Inspection:** Real daylight video previews and custom wrist sizing (6.0 to 8.5 inches) available on WhatsApp (`+91 83870 03453`).
+Kesari Sons is a direct-from-workshop gemstone jewelry manufacturer and crystal curator situated in **Johari Bazaar, Jaipur**, India's historic gem-cutting center. Every bracelet is hand-strung from unheated, un-dyed natural crystals, gemstones, and freshwater baroque pearls with hallmarked 92.5 sterling silver or anti-tarnish 18K gold-micron accents.
 
 ---
 
 ## 2. Complete Product Catalog (9 Handcrafted Designs)
 
 ### 1. Aravalli Trio Crystal Stack (Set of 3) — SKU `KS-001`
-- **URL:** https://kesarisons.shop/#product/aravalli-trio-crystal-bracelet-stack-925-silver
+- **Canonical Page:** https://kesarisons.shop/product/aravalli-trio-crystal-bracelet-stack-925-silver/
 - **Primary Image:** https://kesarisons.shop/aravalli-trio-crystal-bracelet-stack-925-silver.webp
 - **Category:** Multi-Crystal Stacks / 92.5 Silver Crystal Stacks
-- **Retail Price:** ₹2,450 INR (Bulk 10–24: ₹2,083 | 25–49: ₹1,838 | 50+: ₹1,593)
-- **Materials:** Natural Green Moss Agate, Madagascar Rose Quartz, Prehnite, Clear Quartz amplifiers, fluted 92.5 sterling silver focal beads
-- **Dimensions:** 8mm natural round beads, stretch fit (6.5–7.5 in), set of 3 bracelets
-- **Intention & Style:** Grounding energy, heart harmony, and everyday silver-accented layered wear
-
+- **Retail Price:** ₹2,450 INR (Bulk 10–24: ₹2,082 | 25–49: ₹1,838 | 50+: ₹1,592)
+- **Materials:** Natural Green Moss Agate, Rose Quartz & Prehnite • Fluted 92.5 Silver Beads
+- **Dimensions:** 8mm Natural Round Beads • Stretch Fit (6.5–7.5 in)
+- **Overview:** Our signature three-piece crystal ensemble uniting grounding Green Moss Agate, heart-opening Rose Quartz, and serene Prehnite, each accented with a fluted 92.5 sterling silver focal bead and clear quartz amplifiers.
 ### 2. Baroque Pearl & Clear Quartz Bracelet — SKU `KS-002`
-- **URL:** https://kesarisons.shop/#product/freshwater-baroque-pearl-clear-quartz-bracelet
+- **Canonical Page:** https://kesarisons.shop/product/freshwater-baroque-pearl-clear-quartz-bracelet/
 - **Primary Image:** https://kesarisons.shop/freshwater-baroque-pearl-clear-quartz-bracelet.webp
 - **Category:** Freshwater Pearls / Baroque Pearl Bracelets
-- **Retail Price:** ₹1,850 INR (Bulk 10–24: ₹1,573 | 25–49: ₹1,388 | 50+: ₹1,203)
-- **Materials:** Organic white freshwater baroque pearls (Moti) and faceted natural clear rock quartz
-- **Dimensions:** 9–10mm organic pearls, elasticated comfort fit
-- **Intention & Style:** Iridescent natural nacre luxury, clarity, bridal & workwear versatility
-
+- **Retail Price:** ₹1,850 INR (Bulk 10–24: ₹1,572 | 25–49: ₹1,388 | 50+: ₹1,202)
+- **Materials:** Lustrous Freshwater Baroque Pearls & Faceted Clear Quartz
+- **Dimensions:** 9–10mm Organic Pearls • Elasticated Comfort Fit
+- **Overview:** Luminous organic freshwater baroque pearls (Moti) alternating with faceted crystal-clear rock quartz beads for effortless day-to-evening elegance.
 ### 3. Golden Citrine Abundance Bracelet — SKU `KS-003`
-- **URL:** https://kesarisons.shop/#product/natural-golden-citrine-abundance-bracelet
+- **Canonical Page:** https://kesarisons.shop/product/natural-golden-citrine-abundance-bracelet/
 - **Primary Image:** https://kesarisons.shop/natural-golden-citrine-abundance-bracelet.webp
 - **Category:** Healing Crystals / Prosperity & Sunela Crystals
-- **Retail Price:** ₹1,650 INR (Bulk 10–24: ₹1,403 | 25–49: ₹1,238 | 50+: ₹1,073)
-- **Materials:** Natural high-clarity honey-gold Citrine Quartz (Sunela)
-- **Dimensions:** 10mm statement polished beads, stretch fit (6.5–7.5 in)
-- **Intention & Style:** Prosperity, career confidence, positivity, Solar Plexus energy
-
+- **Retail Price:** ₹1,650 INR (Bulk 10–24: ₹1,402 | 25–49: ₹1,238 | 50+: ₹1,072)
+- **Materials:** Natural Honey-Gold Citrine Quartz • High-Clarity Polished Beads
+- **Dimensions:** 10mm Statement Beads • Stretch Fit (6.5–7.5 in)
+- **Overview:** Sunlit honey-gold Citrine (Sunela) beads prized for warmth, confidence, and financial abundance, hand-polished in Jaipur to a glassy internal glow.
 ### 4. Yin-Yang White Howlite & Blue Goldstone Duo — SKU `KS-004`
-- **URL:** https://kesarisons.shop/#product/white-howlite-blue-goldstone-couple-bracelet-set
+- **Canonical Page:** https://kesarisons.shop/product/white-howlite-blue-goldstone-couple-bracelet-set/
 - **Primary Image:** https://kesarisons.shop/white-howlite-blue-goldstone-couple-bracelet-set.webp
 - **Category:** Unisex & Couple Sets / Couple & Yin-Yang Sets
-- **Retail Price:** ₹1,550 INR (Bulk 10–24: ₹1,318 | 25–49: ₹1,163 | 50+: ₹1,008)
-- **Materials:** Natural grey-veined White Howlite and starry Midnight Blue Goldstone
-- **Dimensions:** 8mm beads, unisex wrist fit (7.0–8.0 in), includes 2 full bracelets
-- **Intention & Style:** Calm patience balanced with ambition; ideal couple gift or dual-wrist set
-
+- **Retail Price:** ₹1,550 INR (Bulk 10–24: ₹1,318 | 25–49: ₹1,162 | 50+: ₹1,008)
+- **Materials:** Natural Marbled White Howlite & Midnight Blue Goldstone
+- **Dimensions:** 8mm Smooth Beads • Unisex Wrist Fit (7.0–8.0 in)
+- **Overview:** A bold monochrome contrast pairing calming marble-veined White Howlite with starry Midnight Blue Goldstone—crafted for men, women, or couple gifting.
 ### 5. Peach Moonstone & Grey Agate Luxe Stack — SKU `KS-005`
-- **URL:** https://kesarisons.shop/#product/peach-moonstone-grey-agate-luxe-bracelet-stack
+- **Canonical Page:** https://kesarisons.shop/product/peach-moonstone-grey-agate-luxe-bracelet-stack/
 - **Primary Image:** https://kesarisons.shop/peach-moonstone-grey-agate-luxe-bracelet-stack.webp
 - **Category:** Multi-Crystal Stacks / 18K Gold-Plated Crystal Stacks
-- **Retail Price:** ₹2,650 INR (Bulk 10–24: ₹2,253 | 25–49: ₹1,988 | 50+: ₹1,723)
-- **Materials:** Natural adularescent Peach Moonstone (Chandramani), banded Botswanan Grey Agate, ribbed anti-tarnish 18K gold-micron-plated spacers & teardrop charm
-- **Dimensions:** Graduated 8mm & 10mm beads, set of 3 strands
-- **Intention & Style:** Emotional poise, feminine lunar calm, neutral luxury stack
-
+- **Retail Price:** ₹2,650 INR (Bulk 10–24: ₹2,252 | 25–49: ₹1,988 | 50+: ₹1,722)
+- **Materials:** Natural Peach Moonstone, Botswanan Grey Agate & 18K Gold-Plated Drop Charm
+- **Dimensions:** 8mm & 10mm Graduated Beads • Set of 3 Strands
+- **Overview:** Soft neutral tones of banded Botswana grey agate and glowing peach moonstone (Chandramani) finished with ribbed gold-tone spacer beads and a delicate teardrop charm.
 ### 6. Lavender Amethyst Serenity Bracelet — SKU `KS-006`
-- **URL:** https://kesarisons.shop/#product/lavender-amethyst-serenity-crystal-bracelet
+- **Canonical Page:** https://kesarisons.shop/product/lavender-amethyst-serenity-crystal-bracelet/
 - **Primary Image:** https://kesarisons.shop/lavender-amethyst-serenity-crystal-bracelet.webp
 - **Category:** Healing Crystals / Amethyst & Calming Crystals
-- **Retail Price:** ₹1,450 INR (Bulk 10–24: ₹1,233 | 25–49: ₹1,088 | 50+: ₹943)
-- **Materials:** Unheated translucent pastel Lavender Amethyst Quartz (Jamunia)
-- **Dimensions:** 10mm smooth round beads, stretch fit (6.5–7.5 in)
-- **Intention & Style:** Stress relief, meditation, peaceful sleep, mental clarity
-
+- **Retail Price:** ₹1,450 INR (Bulk 10–24: ₹1,232 | 25–49: ₹1,088 | 50+: ₹942)
+- **Materials:** Translucent Pastel Lavender Amethyst Quartz
+- **Dimensions:** 10mm Smooth Round Beads • Stretch Fit (6.5–7.5 in)
+- **Overview:** Dreamy pastel lilac Amethyst (Jamunia) beads with a soft frosted translucency designed to bring calm, restful sleep, mental clarity, and refined pastel style.
 ### 7. Madagascar Rose Quartz Love Bracelet — SKU `KS-007`
-- **URL:** https://kesarisons.shop/#product/madagascar-rose-quartz-love-bracelet
+- **Canonical Page:** https://kesarisons.shop/product/madagascar-rose-quartz-love-bracelet/
 - **Primary Image:** https://kesarisons.shop/madagascar-rose-quartz-love-bracelet.webp
 - **Category:** Healing Crystals / Love & Heart Chakra Crystals
-- **Retail Price:** ₹1,390 INR (Bulk 10–24: ₹1,182 | 25–49: ₹1,043 | 50+: ₹904)
-- **Materials:** Genuine translucent blush-pink Madagascar Rose Quartz
-- **Dimensions:** 10mm precision-calibrated round beads, stretch fit (6.5–7.5 in)
-- **Intention & Style:** Unconditional love, self-care, Heart Chakra warmth, romantic gifting
-
+- **Retail Price:** ₹1,390 INR (Bulk 10–24: ₹1,182 | 25–49: ₹1,042 | 50+: ₹904)
+- **Materials:** Natural Translucent Madagascar Rose Quartz
+- **Dimensions:** 10mm Round Beads • Comfort Stretch Fit (6.5–7.5 in)
+- **Overview:** Classic blush-pink Madagascar Rose Quartz—revered as the stone of unconditional love, heart chakra balance, and gentle emotional harmony.
 ### 8. Lilac Chalcedony Tranquility Bracelet — SKU `KS-008`
-- **URL:** https://kesarisons.shop/#product/lilac-chalcedony-tranquility-bracelet
+- **Canonical Page:** https://kesarisons.shop/product/lilac-chalcedony-tranquility-bracelet/
 - **Primary Image:** https://kesarisons.shop/lilac-chalcedony-tranquility-bracelet.webp
 - **Category:** Single Strand Classics / Rare Pastel Chalcedony
-- **Retail Price:** ₹1,490 INR (Bulk 10–24: ₹1,267 | 25–49: ₹1,118 | 50+: ₹969)
-- **Materials:** Rare microcrystalline translucent lavender-blue Lilac Chalcedony
-- **Dimensions:** 10mm smooth beads, stretch fit (6.5–7.5 in)
-- **Intention & Style:** Throat chakra communication, calm speech, rare pastel collector stone
-
+- **Retail Price:** ₹1,490 INR (Bulk 10–24: ₹1,266 | 25–49: ₹1,118 | 50+: ₹968)
+- **Materials:** Natural Translucent Lavender Chalcedony
+- **Dimensions:** 10mm Smooth Beads • Stretch Fit (6.5–7.5 in)
+- **Overview:** Velvety lavender-blue Chalcedony beads prized for soothing communication, throat chakra calm, and serene minimalist styling.
 ### 9. Pink Kunzite & Peafowl Agate Contrast Pair — SKU `KS-009`
-- **URL:** https://kesarisons.shop/#product/pink-kunzite-peafowl-agate-contrast-bracelet-duo
+- **Canonical Page:** https://kesarisons.shop/product/pink-kunzite-peafowl-agate-contrast-bracelet-duo/
 - **Primary Image:** https://kesarisons.shop/pink-kunzite-peafowl-agate-contrast-bracelet-duo.webp
 - **Category:** Unisex & Couple Sets / Contrast Gemstone Duos
-- **Retail Price:** ₹1,950 INR (Bulk 10–24: ₹1,658 | 25–49: ₹1,463 | 50+: ₹1,268)
-- **Materials:** Sakura-pink natural Kunzite / Morganite & iridescent emerald-black Peafowl (Peacock) Agate
-- **Dimensions:** 8mm beads, includes 2 complementary contrast bracelets
-- **Intention & Style:** Emotional openness balanced with grounding protection
+- **Retail Price:** ₹1,950 INR (Bulk 10–24: ₹1,658 | 25–49: ₹1,462 | 50+: ₹1,268)
+- **Materials:** Natural Pink Kunzite / Morganite & Iridescent Peafowl Agate
+- **Dimensions:** 8mm Beads • Includes Both Complementary Bracelets
+- **Overview:** An expressive dual-bracelet pairing uniting soft sakura-pink Kunzite with deep iridescent emerald-black Peafowl (Peacock) Agate.
 
 ---
 
-## 3. Frequently Asked Questions (Structured Summary)
+## 3. Frequently Asked Questions
 
-- **Are Kesari Sons crystals and pearls genuine?** Yes. Every stone and pearl is 100% natural, ethically sourced, and hand-sorted at our Johari Bazaar, Jaipur workshop without glass or plastic fillers. Customers can also request real daylight photos/videos on WhatsApp before dispatch.
-- **How does wholesale pricing work?** Mixing 10–24 pieces across any designs grants 15% off; 25–49 pieces grants 25% off; 50+ pieces grants 35% off automatically inside the shopping bag or bulk estimator.
-- **How fast is delivery and do you ship internationally?** Orders dispatch from Jaipur within 2–4 working days via insured air courier across India and globally (USA, UK, Canada, Australia, UAE, EU).
-- **How do I care for crystal & 92.5 silver bracelets?** Roll bracelets gently onto the wrist rather than over-stretching the double-core cord, keep away from harsh perfumes, and wipe 92.5 silver spacers with a dry soft cloth.
+- **Are Kesari Sons crystals and pearls genuine?** Yes. 100% natural, ethically sourced and hand-sorted in Johari Bazaar, Jaipur with daylight WhatsApp video inspection on request.
+- **How does wholesale pricing work?** Mixing 10–24 pieces across designs grants 15% off; 25–49 pieces grants 25% off; 50+ pieces grants 35% off automatically inside the shopping bag or bulk estimator.
+- **How fast is delivery and do you ship internationally?** Insured air dispatch within 2–4 working days across India and global delivery to the USA, UK, Canada, Australia, UAE, and Europe.
