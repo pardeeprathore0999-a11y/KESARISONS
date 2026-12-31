@@ -1,6 +1,38 @@
 {
-  "updatedAt": 1798276000000,
+  "updatedAt": 1798711590001,
   "products": [
+    {
+      "id": 10,
+      "slug": "faceted-red-jasper-lapis-heart-bracelet",
+      "name": "Faceted Red Jasper & Lapis Heart Bracelet",
+      "category": "Healing Crystals",
+      "subcategory": "Grounding & Love Bracelets",
+      "tag": "100% Natural • Handcrafted",
+      "baseInr": 1380,
+      "material": "Natural Red Jasper • Lapis Lazuli Heart",
+      "dimensions": "Length: 7.2 in (Stretchable) • Beads: 8mm & 4mm Faceted",
+      "karigarHours": "4",
+      "img": "faceted-red-jasper-lapis-heart-bracelet.webp",
+      "imgAlt": "Handcrafted faceted Red Jasper beaded bracelet with Lapis Lazuli heart charm by Kesari Sons Jaipur",
+      "img2": "faceted-red-jasper-lapis-heart-bracelet-bead-closeup.webp",
+      "img2Alt": "Macro closeup of 8mm and 4mm faceted Red Jasper gemstones, 925 silver spacers, and blue Lapis Lazuli heart bead",
+      "img3": "faceted-red-jasper-lapis-heart-bracelet-studio-detail.webp",
+      "img3Alt": "Studio detail shot of dual-size Red Jasper crystal stretch bracelet showing natural stone cuts and silver accents",
+      "img4": "faceted-red-jasper-lapis-heart-bracelet-wrist-daylight.webp",
+      "img4Alt": "Model wearing Red Jasper and Lapis Lazuli heart charm bracelet on wrist in natural daylight",
+      "img5": "faceted-red-jasper-lapis-heart-bracelet-packaging-detail.webp",
+      "img5Alt": "Kesari Sons luxury jewelry box packaging with authenticity card for Red Jasper crystal bracelet",
+      "vid1": "",
+      "vid2": "",
+      "desc": "Experience the grounding strength of Earth paired with celestial heart energy. Handcrafted in Jaipur by Kesari Sons, this unique asymmetrical bracelet features graduated 8mm and 4mm faceted Natural Red Jasper beads, accented with genuine 925 Sterling Silver spacers and a hand-carved deep blue Lapis Lazuli heart charm. Designed on a durable, high-elasticity jewelry cord, it brings daily confidence, emotional stability, and effortless elegance to both casual and ethnic outfits.",
+      "craftDetails": "",
+      "seoH1": "Faceted Red Jasper & Lapis Heart Bracelet — Healing Crystals (Jaipur)",
+      "seoSubheading": "Natural Red Jasper • Lapis Lazuli Heart • Length: 7.2 in (Stretchable) • Beads: 8mm & 4mm Faceted",
+      "seoTitle": "Faceted Red Jasper & Lapis Heart Bracelet | Kesari Sons",
+      "seoDesc": "Experience the grounding strength of Earth paired with celestial heart energy. Handcrafted in Jaipur by Kesari Sons, this unique asymmetrical bracelet features",
+      "seoKeywords": "faceted red jasper & lapis heart bracelet, healing crystals, natural crystal bracelet, jaipur gemstone bracelet, kesari sons",
+      "isNewArrival": true
+    },
     {
       "id": 1,
       "slug": "aravalli-trio-crystal-bracelet-stack-925-silver",
@@ -188,7 +220,9 @@
       "seoDesc": "Genuine 10mm Madagascar Rose Quartz bracelet in translucent blush pink. Stone of unconditional love & emotional harmony, hand-strung in Johari Bazaar Jaipur.",
       "seoKeywords": "madagascar rose quartz bracelet, pink rose quartz crystal bracelet india, heart chakra healing bracelet, genuine rose quartz 10mm, jaipur crystal jewelry",
       "isNewArrival": true,
-      "isBestseller": false
+      "isBestseller": false,
+      "vid1": "",
+      "vid2": ""
     },
     {
       "id": 8,
