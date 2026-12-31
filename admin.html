@@ -1777,15 +1777,12 @@
     const getPublishCfg = () => {
       let base = {};
       try { base = JSON.parse(localStorage.getItem(PUBLISH_CFG_KEY) || '{}') || {}; } catch (e) { base = {}; }
-      if (base.token) {
-        try { if (!sessionStorage.getItem(PUBLISH_TOKEN_SESSION_KEY)) sessionStorage.setItem(PUBLISH_TOKEN_SESSION_KEY, base.token); } catch (e) {}
-        const clean = { owner: base.owner || '', repo: base.repo || '', branch: base.branch || 'main' };
-        try { localStorage.setItem(PUBLISH_CFG_KEY, JSON.stringify(clean)); } catch (e) {}
-        base = clean;
-      }
       let tok = '';
-      try { tok = sessionStorage.getItem(PUBLISH_TOKEN_SESSION_KEY) || ''; } catch (e) {}
-      return { owner: base.owner || '', repo: base.repo || '', branch: base.branch || 'main', token: tok };
+      try { tok = sessionStorage.getItem(PUBLISH_TOKEN_SESSION_KEY) || base.token || ''; } catch (e) { tok = base.token || ''; }
+      if (tok) {
+        try { sessionStorage.setItem(PUBLISH_TOKEN_SESSION_KEY, tok); } catch (e) {}
+      }
+      return { owner: base.owner || 'pardeeprathore0999-a11y', repo: base.repo || 'KESARISONS', branch: base.branch || 'main', token: tok };
     };
 
     window.refreshTokenStatusUI = function() {
@@ -1793,34 +1790,42 @@
       if (!el) return;
       const hasTok = !!getPublishCfg().token;
       el.textContent = hasTok
-        ? '✓ GitHub token active for this browser tab only (clears on Lock or Tab Close).'
-        : 'ℹ️ No active session token. Paste token above when you are ready to Publish Live.';
+        ? '✓ GitHub token saved & active — products auto-publish live every time you save!'
+        : 'ℹ️ Paste your GitHub token once above & Save — then every product update auto-publishes live.';
       el.className = 'text-[11px] font-medium ' + (hasTok ? 'text-emerald-700' : 'text-slate-500');
     };
 
     window.savePublishCfg = function() {
       const v = id => (document.getElementById(id)?.value || '').trim();
       const prev = getPublishCfg();
-      const cleanCfg = { owner: v('pub-owner'), repo: v('pub-repo'), branch: v('pub-branch') || 'main' };
-      localStorage.setItem(PUBLISH_CFG_KEY, JSON.stringify(cleanCfg));
-      const newTok = v('pub-token');
+      const newTok = v('pub-token') || prev.token || '';
+      const savedCfg = {
+        owner: v('pub-owner') || 'pardeeprathore0999-a11y',
+        repo: v('pub-repo') || 'KESARISONS',
+        branch: v('pub-branch') || 'main',
+        token: newTok
+      };
+      localStorage.setItem(PUBLISH_CFG_KEY, JSON.stringify(savedCfg));
       if (newTok) {
         try { sessionStorage.setItem(PUBLISH_TOKEN_SESSION_KEY, newTok); } catch (e) {}
         const tokInput = document.getElementById('pub-token');
         if (tokInput) tokInput.value = '';
-      } else if (prev.token) {
-        try { sessionStorage.setItem(PUBLISH_TOKEN_SESSION_KEY, prev.token); } catch (e) {}
       }
       window.refreshTokenStatusUI();
-      showToast('Publish settings saved (token is session-only)');
+      showToast('✓ Publish settings & token saved! Ab har update auto-publish hoga.');
     };
 
     window.clearPublishToken = function() {
       try { sessionStorage.removeItem(PUBLISH_TOKEN_SESSION_KEY); } catch (e) {}
+      try {
+        const base = JSON.parse(localStorage.getItem(PUBLISH_CFG_KEY) || '{}') || {};
+        delete base.token;
+        localStorage.setItem(PUBLISH_CFG_KEY, JSON.stringify(base));
+      } catch (e) {}
       const tokInput = document.getElementById('pub-token');
       if (tokInput) tokInput.value = '';
       window.refreshTokenStatusUI();
-      showToast('Session GitHub token cleared');
+      showToast('Saved GitHub token cleared');
     };
 
     window.downloadCmsJson = function() {
