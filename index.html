@@ -517,6 +517,394 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       cursor: wait;
     }
 
+    /* Animated Order Now Truck Button (Kesari Sons) */
+    .ks-order-anim-btn {
+      position: relative;
+      height: 54px;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, #1b1e23 0%, #0b0d10 100%);
+      color: #ffffff;
+      cursor: pointer;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+      transition: transform 0.2s ease, background 0.5s ease, box-shadow 0.4s ease, border-color 0.3s ease;
+    }
+    .ks-order-anim-btn:hover:not(.animating):not(.done) {
+      transform: translateY(-1.5px);
+      border-color: rgba(212, 175, 55, 0.72);
+      box-shadow: 0 16px 28px rgba(0, 0, 0, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    }
+    .ks-order-anim-btn:active:not(.animating) {
+      transform: scale(0.98);
+    }
+    .ks-order-anim-btn .btn-text {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .ks-order-anim-btn.animating .btn-text,
+    .ks-order-anim-btn.done .btn-text {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    .ks-order-anim-btn .btn-done {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      opacity: 0;
+      transform: scale(0.85);
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .ks-order-anim-btn.done {
+      background: linear-gradient(180deg, #0b4f41 0%, #073d32 100%);
+      border-color: rgba(74, 222, 128, 0.45);
+      box-shadow: 0 12px 28px rgba(7, 61, 50, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.18);
+    }
+    .ks-order-anim-btn.done .btn-done {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .ks-order-anim-btn .check-icon,
+    .ks-cart-anim-btn .check-icon {
+      width: 16px;
+      height: 16px;
+      stroke: #4ade80;
+      stroke-width: 3;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      shrink: 0;
+    }
+    .ks-order-anim-btn .road {
+      position: absolute;
+      bottom: 5px;
+      left: 0;
+      width: 100%;
+      height: 3.5px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    .ks-order-anim-btn .road::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 12px, transparent 12px 24px);
+      animation: ksMoveRoad 0.45s linear infinite;
+      animation-play-state: paused;
+    }
+    .ks-order-anim-btn.animating .road { opacity: 1; }
+    .ks-order-anim-btn.animating .road::before { animation-play-state: running; }
+    @keyframes ksMoveRoad {
+      from { transform: translateX(0); }
+      to { transform: translateX(-24px); }
+    }
+    .ks-order-anim-btn .truck-wrap {
+      position: absolute;
+      bottom: 8px;
+      left: -130px;
+      width: 115px;
+      height: 36px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .ks-order-anim-btn.animating .truck-wrap {
+      opacity: 1;
+      animation: ksDriveTruck 3.2s cubic-bezier(0.45, 0, 0.55, 1) forwards;
+    }
+    @keyframes ksDriveTruck {
+      0% { left: -120px; }
+      22% { left: calc(50% - 57px); }
+      50% { left: calc(50% - 57px); }
+      100% { left: calc(100% + 24px); }
+    }
+    .ks-order-anim-btn .parcel-box {
+      position: absolute;
+      bottom: 13px;
+      left: calc(50% - 76px);
+      width: 14px;
+      height: 14px;
+      background: #d97706;
+      border: 1.5px solid #92400e;
+      border-radius: 2px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .ks-order-anim-btn .parcel-box::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 5px;
+      width: 2px;
+      height: 100%;
+      background: #fde68a;
+    }
+    .ks-order-anim-btn.animating .parcel-box {
+      animation: ksLoadBox 3.2s ease forwards;
+    }
+    @keyframes ksLoadBox {
+      0%, 18% { opacity: 0; transform: translate(-15px, 0) scale(0.8); }
+      26% { opacity: 1; transform: translate(12px, 0) scale(1); }
+      38% { opacity: 1; transform: translate(34px, -6px) scale(0.95); }
+      46% { opacity: 0; transform: translate(48px, -2px) scale(0.6); }
+      100% { opacity: 0; }
+    }
+    .ks-order-anim-btn .beam {
+      position: absolute;
+      right: -38px;
+      bottom: 6px;
+      width: 44px;
+      height: 18px;
+      background: linear-gradient(90deg, rgba(254, 240, 138, 0.55) 0%, rgba(254, 240, 138, 0) 100%);
+      clip-path: polygon(0 35%, 100% 0, 100% 100%, 0 65%);
+      pointer-events: none;
+    }
+    .ks-order-anim-btn .speed-lines {
+      position: absolute;
+      left: -26px;
+      top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      opacity: 0;
+    }
+    .ks-order-anim-btn .speed-lines span {
+      display: block;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.45);
+      border-radius: 2px;
+    }
+    .ks-order-anim-btn .speed-lines span:nth-child(1) { width: 18px; }
+    .ks-order-anim-btn .speed-lines span:nth-child(2) { width: 12px; margin-left: 6px; }
+    .ks-order-anim-btn .speed-lines span:nth-child(3) { width: 16px; }
+    .ks-order-anim-btn.animating .speed-lines {
+      animation: ksShowSpeed 3.2s ease forwards;
+    }
+    @keyframes ksShowSpeed {
+      0%, 48% { opacity: 0; }
+      60%, 85% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* Animated Add to Cart Button (Kesari Sons) */
+    .ks-cart-anim-btn {
+      position: relative;
+      height: 36px;
+      min-width: 128px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #1b1e23 0%, #0b0d10 100%);
+      color: #ffffff;
+      cursor: pointer;
+      overflow: hidden;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.16);
+      transition: transform 0.2s ease, background 0.45s ease, box-shadow 0.35s ease;
+    }
+    .ks-cart-anim-btn.ks-cart-anim-lg {
+      height: 48px;
+      min-width: 180px;
+    }
+    .ks-cart-anim-btn:hover:not(.animating):not(.done) {
+      transform: translateY(-1.5px);
+      box-shadow: 0 12px 22px rgba(0, 0, 0, 0.24), inset 0 1px 1px rgba(255, 255, 255, 0.22);
+    }
+    .ks-cart-anim-btn:active:not(.animating) {
+      transform: scale(0.96);
+    }
+    .ks-cart-anim-btn .btn-text {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 0 14px;
+      transition: opacity 0.28s ease, transform 0.28s ease;
+    }
+    .ks-cart-anim-btn.animating .btn-text,
+    .ks-cart-anim-btn.done .btn-text {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    .ks-cart-anim-btn .btn-done {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      opacity: 0;
+      transform: scale(0.85);
+      pointer-events: none;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .ks-cart-anim-btn.done {
+      background: linear-gradient(180deg, #0b4f41 0%, #073d32 100%);
+      box-shadow: 0 10px 22px rgba(7, 61, 50, 0.38), inset 0 1px 1px rgba(255, 255, 255, 0.18);
+    }
+    .ks-cart-anim-btn.done .btn-done {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .ks-cart-anim-btn .track {
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      width: 100%;
+      height: 2.5px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .ks-cart-anim-btn .track::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.42) 0 8px, transparent 8px 16px);
+      animation: ksMoveTrack 0.4s linear infinite;
+      animation-play-state: paused;
+    }
+    .ks-cart-anim-btn.animating .track { opacity: 1; }
+    .ks-cart-anim-btn.animating .track::before { animation-play-state: running; }
+    @keyframes ksMoveTrack {
+      from { transform: translateX(0); }
+      to { transform: translateX(-16px); }
+    }
+    .ks-cart-anim-btn .cart-wrap {
+      position: absolute;
+      bottom: 6px;
+      left: -42px;
+      width: 32px;
+      height: 26px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .ks-cart-anim-btn.ks-cart-anim-lg .cart-wrap {
+      bottom: 9px;
+      width: 40px;
+      height: 32px;
+    }
+    .ks-cart-anim-btn.animating .cart-wrap {
+      opacity: 1;
+      animation: ksRollCart 2.2s cubic-bezier(0.45, 0, 0.55, 1) forwards;
+    }
+    @keyframes ksRollCart {
+      0% { left: -44px; }
+      28% { left: calc(50% - 17px); }
+      60% { left: calc(50% - 17px); }
+      100% { left: calc(100% + 16px); }
+    }
+    .ks-cart-anim-btn .item-box {
+      position: absolute;
+      top: -16px;
+      left: calc(50% - 6px);
+      width: 12px;
+      height: 12px;
+      background: #f59e0b;
+      border: 1.5px solid #b45309;
+      border-radius: 2.5px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .ks-cart-anim-btn.ks-cart-anim-lg .item-box {
+      width: 15px;
+      height: 15px;
+      left: calc(50% - 7.5px);
+    }
+    .ks-cart-anim-btn .item-box::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 4px;
+      width: 2px;
+      height: 100%;
+      background: #fef3c7;
+    }
+    .ks-cart-anim-btn.animating .item-box {
+      animation: ksDropItem 2.2s ease forwards;
+    }
+    @keyframes ksDropItem {
+      0%, 26% { opacity: 0; transform: translateY(-8px) rotate(-12deg) scale(0.9); }
+      36% { opacity: 1; transform: translateY(12px) rotate(0deg) scale(1); }
+      48% { opacity: 1; transform: translateY(25px) rotate(8deg) scale(0.85); }
+      56%, 100% { opacity: 0; transform: translateY(30px) scale(0.4); }
+    }
+
+    /* Wishlist / Favorite Heart Burst Animation */
+    .ks-heart-btn {
+      overflow: visible !important;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, border-color 0.25s ease;
+    }
+    .ks-heart-btn svg {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease, fill 0.25s ease;
+    }
+    .ks-heart-btn.is-liked svg {
+      color: #e11d48 !important;
+      fill: #e11d48 !important;
+    }
+    .ks-heart-btn.heart-pop svg {
+      animation: ksHeartPop 0.62s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .ks-heart-btn.heart-pop::after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 2px solid rgba(225, 29, 72, 0.65);
+      pointer-events: none;
+      animation: ksHeartRing 0.62s ease-out forwards;
+    }
+    @keyframes ksHeartPop {
+      0% { transform: scale(1); }
+      28% { transform: scale(1.52); }
+      54% { transform: scale(0.86); }
+      78% { transform: scale(1.22); }
+      100% { transform: scale(1); }
+    }
+    @keyframes ksHeartRing {
+      0% { transform: scale(0.7); opacity: 0.9; }
+      100% { transform: scale(1.75); opacity: 0; }
+    }
+    .ks-floating-heart {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      pointer-events: none;
+      z-index: 30;
+      font-size: 12px;
+      line-height: 1;
+      color: #e11d48;
+      text-shadow: 0 2px 6px rgba(225, 29, 72, 0.35);
+      animation: ksHeartFloat 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes ksHeartFloat {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.4) rotate(0deg);
+      }
+      22% {
+        opacity: 1;
+        transform: translate(calc(-50% + var(--hx, 0px) * 0.35), calc(-50% + var(--hy, -24px) * 0.35)) scale(1.15) rotate(var(--hr, 0deg));
+      }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--hx, 0px)), calc(-50% + var(--hy, -36px))) scale(0.65) rotate(var(--hr, 12deg));
+      }
+    }
+
     /* Cute Order Celebration Animations */
     @keyframes ksPopIn {
       0% { opacity: 0; transform: scale(0.72) translateY(18px); }
@@ -1494,9 +1882,33 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
           <span id="cart-subtotal-display" class="text-base text-obsidian font-bold">₹0</span>
         </div>
         <button type="submit" id="razorpay-pay-btn" form="checkout-customer-form"
-          class="checkout-order-btn w-full py-3.5 px-5 text-xs uppercase tracking-[0.14em] font-semibold flex items-center justify-center gap-2">
-          <i data-lucide="shield-check" class="w-4 h-4 shrink-0 text-champagne"></i>
-          <span id="checkout-btn-label">Confirm &amp; Place Order</span>
+          class="ks-order-anim-btn w-full px-5 text-xs uppercase tracking-[0.14em] font-semibold flex items-center justify-center">
+          <span class="btn-text">
+            <i data-lucide="shield-check" class="w-4 h-4 shrink-0 text-champagne"></i>
+            <span id="checkout-btn-label">Confirm &amp; Place Order</span>
+          </span>
+          <span class="btn-done">
+            <svg class="check-icon" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            Order Placed
+          </span>
+          <div class="road"></div>
+          <div class="parcel-box"></div>
+          <div class="truck-wrap">
+            <div class="speed-lines"><span></span><span></span><span></span></div>
+            <svg viewBox="0 0 115 36" width="115" height="36" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="4" width="68" height="24" rx="2" fill="#f8fafc" />
+              <text x="36" y="18" font-size="6.8" font-weight="700" fill="#073d32" text-anchor="middle" font-family="Arial, sans-serif">KESARI SONS</text>
+              <rect x="2" y="24" width="68" height="3" fill="#f59e0b" />
+              <path d="M70 11 H86 L95 19 V28 H70 Z" fill="#e2e8f0" />
+              <path d="M74 14 H84 L90 20 H74 Z" fill="#1e293b" />
+              <rect x="92" y="22" width="4" height="4" rx="1" fill="#fef08a" />
+              <circle cx="22" cy="29" r="5" fill="#111827" stroke="#9ca3af" stroke-width="1.5" />
+              <circle cx="78" cy="29" r="5" fill="#111827" stroke="#9ca3af" stroke-width="1.5" />
+            </svg>
+            <div class="beam"></div>
+          </div>
         </button>
         <p class="text-[10px] text-center text-slate-500">Instant order receipt &amp; email alert • Confirm payment via WhatsApp</p>
       </div>
@@ -2206,9 +2618,9 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
               <img src="${esc(resolveStoreImage(p.img))}" alt="${esc(p.imgAlt || p.name)}" loading="lazy" decoding="async" onclick="window.openProductPage(${p.id})"
                 class="rr-card-img w-full h-full object-cover cursor-pointer" />
               ${p.isNewArrival ? '<span class="absolute top-2 left-2 bg-matteBlack text-white px-2 py-0.5 rounded-full text-[8px] uppercase tracking-wider font-semibold shadow-sm">New Arrival</span>' : (p.isBestseller ? '<span class="ks-bestseller-badge">Bestseller</span>' : '')}
-              <button type="button" onclick="window.toggleWishlist(${p.id})" aria-label="Save to Wishlist"
-                class="balloon-theme-silver absolute top-2 right-2 w-8 h-8 flex items-center justify-center">
-                <i data-lucide="heart" class="w-3.5 h-3.5 ${isSaved ? 'fill-current text-matteBlack' : ''}"></i>
+              <button type="button" data-wishlist-id="${p.id}" onclick="window.toggleWishlist(${p.id}, this)" aria-label="Save to Wishlist"
+                class="balloon-theme-silver ks-heart-btn ${isSaved ? 'is-liked' : ''} absolute top-2 right-2 w-8 h-8 flex items-center justify-center">
+                <i data-lucide="heart" class="w-3.5 h-3.5 ${isSaved ? 'fill-current' : ''}"></i>
               </button>
             </div>
             <div class="px-0.5 text-center sm:text-left space-y-1">
@@ -2223,10 +2635,30 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
             </div>
           </div>
           <div class="pt-2 mt-1 flex justify-center sm:justify-start">
-            <button type="button" onclick="window.addToCart(${p.id}, ${state.commerceMode === 'B2B' ? 10 : 1})"
-              class="btn-silver-primary inline-flex items-center justify-center gap-1 px-3 py-1 text-[8.5px] sm:text-[9px] uppercase tracking-[0.1em] font-semibold">
-              <i data-lucide="shopping-bag" class="w-2.5 h-2.5"></i>
-              <span>${state.commerceMode === 'B2B' ? 'Add 10 Pcs' : 'Add to Bag'}</span>
+            <button type="button" onclick="window.addToCart(${p.id}, ${state.commerceMode === 'B2B' ? 10 : 1}, this)"
+              class="ks-cart-anim-btn inline-flex items-center justify-center text-[9px] sm:text-[10px] uppercase tracking-[0.09em] font-semibold">
+              <span class="btn-text">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span>${state.commerceMode === 'B2B' ? 'Add 10 Pcs' : 'Add to Cart'}</span>
+              </span>
+              <span class="btn-done">
+                <svg class="check-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Added to Cart</span>
+              </span>
+              <div class="track"></div>
+              <div class="item-box"></div>
+              <div class="cart-wrap">
+                <svg viewBox="0 0 44 36" width="32" height="26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 5H9L13.5 23H34L38 11H11.5" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M13 17H36" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="16" cy="29" r="3.5" fill="#f8fafc"/>
+                  <circle cx="32" cy="29" r="3.5" fill="#f8fafc"/>
+                </svg>
+              </div>
             </button>
           </div>
         </article>
@@ -2672,7 +3104,30 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
               ${prod.craftDetails ? `<div class="p-3 text-slate-600">${esc(prod.craftDetails)}</div>` : ''}
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
-              <button type="button" onclick="window.addToCart(${prod.id}, 1); window.toggleDrawer('cart-drawer', true);" class="btn-silver-primary py-3 text-xs uppercase tracking-[0.16em] font-semibold"><span>Add to Bag</span></button>
+              <button type="button" onclick="window.addToCart(${prod.id}, 1, this); setTimeout(() => window.toggleDrawer('cart-drawer', true), 2350);" class="ks-cart-anim-btn ks-cart-anim-lg w-full text-xs uppercase tracking-[0.16em] font-semibold">
+                <span class="btn-text">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                  <span>Add to Cart</span>
+                </span>
+                <span class="btn-done">
+                  <svg class="check-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Added to Cart</span>
+                </span>
+                <div class="track"></div>
+                <div class="item-box"></div>
+                <div class="cart-wrap">
+                  <svg viewBox="0 0 44 36" width="40" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 5H9L13.5 23H34L38 11H11.5" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M13 17H36" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="16" cy="29" r="3.5" fill="#f8fafc"/>
+                    <circle cx="32" cy="29" r="3.5" fill="#f8fafc"/>
+                  </svg>
+                </div>
+              </button>
               <a href="https://wa.me/918387003453?text=${encodeURIComponent('Namaste Kesari Sons, I want to enquire / see daylight video for: ' + prod.name)}" onclick="window.logProductEnquiry(${esc(JSON.stringify(prod.name))})" target="_blank" rel="noopener noreferrer" class="btn-silver-secondary py-3 text-xs uppercase tracking-[0.16em] font-semibold text-center flex items-center justify-center"><span>Daylight Video / WhatsApp</span></a>
             </div>
             <div class="grid grid-cols-2 gap-2 pt-1 text-[11px]">
@@ -2762,14 +3217,26 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       window.renderCart();
     };
 
-    window.addToCart = function(id, qty) {
+    window.addToCart = function(id, qty, btnEl) {
+      if (btnEl && (btnEl.classList.contains('animating') || btnEl.classList.contains('done'))) return;
       const quantity = qty || 1;
       const existing = state.cart.find((i) => String(i.id) === String(id));
       if (existing) existing.qty += quantity;
       else state.cart.push({ id, qty: quantity });
       persistState();
       window.renderCart();
-      showToast(quantity >= 10 ? `Added ${quantity}-Pc Bulk Lot` : 'Added to Bag');
+      showToast(quantity >= 10 ? `Added ${quantity}-Pc Bulk Lot` : 'Added to Cart');
+
+      if (btnEl) {
+        btnEl.classList.add('animating');
+        setTimeout(() => {
+          btnEl.classList.remove('animating');
+          btnEl.classList.add('done');
+          setTimeout(() => {
+            btnEl.classList.remove('done');
+          }, 2500);
+        }, 2200);
+      }
 
       const prod = PRODUCTS.find((p) => String(p.id) === String(id));
       const { totalQty, payableInr } = calculateCartTotals();
@@ -2865,12 +3332,48 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       if (btnLbl) btnLbl.textContent = 'Confirm Order • ' + formatPrice(payableInr);
     };
 
-    window.toggleWishlist = function(id) {
+    window.toggleWishlist = function(id, btnEl) {
       const idx = state.wishlist.indexOf(id);
-      if (idx === -1) { state.wishlist.push(id); showToast('Saved to Wishlist'); }
+      const nowSaved = idx === -1;
+      if (nowSaved) { state.wishlist.push(id); showToast('Saved to Wishlist ♥'); }
       else { state.wishlist.splice(idx, 1); showToast('Removed from Wishlist'); }
       persistState();
-      renderAllSections();
+
+      document.querySelectorAll(`[data-wishlist-id="${id}"]`).forEach((el) => {
+        el.classList.toggle('is-liked', nowSaved);
+        const icon = el.querySelector('svg, i');
+        if (icon) icon.classList.toggle('fill-current', nowSaved);
+        if (nowSaved) {
+          el.classList.remove('heart-pop');
+          void el.offsetWidth;
+          el.classList.add('heart-pop');
+          setTimeout(() => el.classList.remove('heart-pop'), 650);
+        }
+      });
+
+      if (nowSaved && btnEl) {
+        const particles = [
+          { hx: '-22px', hy: '-32px', hr: '-18deg', size: '13px', delay: '0ms' },
+          { hx: '0px', hy: '-42px', hr: '6deg', size: '15px', delay: '40ms' },
+          { hx: '22px', hy: '-30px', hr: '20deg', size: '12px', delay: '70ms' },
+          { hx: '-14px', hy: '-48px', hr: '-12deg', size: '10px', delay: '110ms' },
+          { hx: '16px', hy: '-46px', hr: '15deg', size: '11px', delay: '90ms' },
+          { hx: '4px', hy: '-26px', hr: '-8deg', size: '9px', delay: '140ms' }
+        ];
+        particles.forEach((pt) => {
+          const h = document.createElement('span');
+          h.className = 'ks-floating-heart';
+          h.textContent = '♥';
+          h.style.setProperty('--hx', pt.hx);
+          h.style.setProperty('--hy', pt.hy);
+          h.style.setProperty('--hr', pt.hr);
+          h.style.fontSize = pt.size;
+          h.style.animationDelay = pt.delay;
+          btnEl.appendChild(h);
+          setTimeout(() => h.remove(), 1050);
+        });
+      }
+
       window.renderWishlist();
     };
 
@@ -3217,6 +3720,11 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
 
       const payBtn = document.getElementById('razorpay-pay-btn');
       const btnLbl = document.getElementById('checkout-btn-label');
+      if (payBtn && (payBtn.classList.contains('animating') || payBtn.classList.contains('done'))) return;
+      if (payBtn) {
+        payBtn.disabled = true;
+        payBtn.classList.add('animating');
+      }
 
       const orderPayload = {
         orderId,
@@ -3251,9 +3759,6 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
       state.couponDiscountPct = 0;
       persistState();
       window.renderCart();
-      window.toggleDrawer('cart-drawer', false);
-      if (payBtn) payBtn.disabled = false;
-      if (btnLbl) btnLbl.textContent = 'Confirm & Place Order';
 
       const waCopyMsg = [
         'Order Confirmed: ' + orderId,
@@ -3399,8 +3904,25 @@ lucide.createIcons({icons});\``);if(typeof document>"u")throw new Error("`create
           </div>
         </div>
       `;
-      window.switchMainView('order-success');
       if (window.lucide) window.lucide.createIcons();
+      const finalizeOrderTransition = () => {
+        window.toggleDrawer('cart-drawer', false);
+        window.switchMainView('order-success');
+        if (payBtn) {
+          payBtn.classList.remove('animating', 'done');
+          payBtn.disabled = false;
+        }
+        if (btnLbl) btnLbl.textContent = 'Confirm & Place Order';
+      };
+      if (payBtn) {
+        setTimeout(() => {
+          payBtn.classList.remove('animating');
+          payBtn.classList.add('done');
+          setTimeout(finalizeOrderTransition, 900);
+        }, 3200);
+      } else {
+        finalizeOrderTransition();
+      }
     };
 
     // =========================================================================
